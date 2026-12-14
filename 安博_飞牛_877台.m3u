@@ -1,0 +1,1755 @@
+#EXTM3U
+#EXTINF:-1 group-title="台灣頻道",中視
+http://192.168.50.176:8688/ch/333.m3u8
+#EXTINF:-1 group-title="台灣頻道",華視
+http://192.168.50.176:8688/ch/3490.m3u8
+#EXTINF:-1 group-title="台灣頻道",公視
+http://192.168.50.176:8688/ch/86.m3u8
+#EXTINF:-1 group-title="台灣頻道",客家電視
+http://192.168.50.176:8688/ch/76.m3u8
+#EXTINF:-1 group-title="台灣頻道",八大第一
+http://192.168.50.176:8688/ch/318.m3u8
+#EXTINF:-1 group-title="台灣頻道",八大綜合
+http://192.168.50.176:8688/ch/3258.m3u8
+#EXTINF:-1 group-title="台灣頻道",八大綜合
+http://192.168.50.176:8688/ch/2286.m3u8
+#EXTINF:-1 group-title="台灣頻道",東風衛視
+http://192.168.50.176:8688/ch/3262.m3u8
+#EXTINF:-1 group-title="台灣頻道",三立臺灣
+http://192.168.50.176:8688/ch/35.m3u8
+#EXTINF:-1 group-title="台灣頻道",三立臺灣
+http://192.168.50.176:8688/ch/21.m3u8
+#EXTINF:-1 group-title="台灣頻道",三立都會
+http://192.168.50.176:8688/ch/2435.m3u8
+#EXTINF:-1 group-title="台灣頻道",三立都會
+http://192.168.50.176:8688/ch/1001.m3u8
+#EXTINF:-1 group-title="台灣頻道",東森綜合
+http://192.168.50.176:8688/ch/372.m3u8
+#EXTINF:-1 group-title="台灣頻道",東森綜合
+http://192.168.50.176:8688/ch/3487.m3u8
+#EXTINF:-1 group-title="台灣頻道",東森超視
+http://192.168.50.176:8688/ch/80.m3u8
+#EXTINF:-1 group-title="台灣頻道",東森購物2
+http://192.168.50.176:8688/ch/1156.m3u8
+#EXTINF:-1 group-title="台灣頻道",中天綜合
+http://192.168.50.176:8688/ch/3072.m3u8
+#EXTINF:-1 group-title="台灣頻道",中天綜合
+http://192.168.50.176:8688/ch/54.m3u8
+#EXTINF:-1 group-title="台灣頻道",中天娛樂
+http://192.168.50.176:8688/ch/324.m3u8
+#EXTINF:-1 group-title="台灣頻道",TVBS歡樂
+http://192.168.50.176:8688/ch/40.m3u8
+#EXTINF:-1 group-title="台灣頻道",TVBS歡樂
+http://192.168.50.176:8688/ch/3486.m3u8
+#EXTINF:-1 group-title="台灣頻道",八大精彩
+http://192.168.50.176:8688/ch/1024.m3u8
+#EXTINF:-1 group-title="台灣頻道",JET綜合
+http://192.168.50.176:8688/ch/41.m3u8
+#EXTINF:-1 group-title="台灣頻道",東森購物1
+http://192.168.50.176:8688/ch/1155.m3u8
+#EXTINF:-1 group-title="台灣頻道",TVBS
+http://192.168.50.176:8688/ch/2273.m3u8
+#EXTINF:-1 group-title="台灣頻道",國興衛視
+http://192.168.50.176:8688/ch/65.m3u8
+#EXTINF:-1 group-title="台灣頻道",八大娱乐
+http://192.168.50.176:8688/ch/105.m3u8
+#EXTINF:-1 group-title="台灣頻道",高點綜合
+http://192.168.50.176:8688/ch/99.m3u8
+#EXTINF:-1 group-title="台灣頻道",中天亞洲
+http://192.168.50.176:8688/ch/322.m3u8
+#EXTINF:-1 group-title="台灣頻道",民視第一台
+http://192.168.50.176:8688/ch/3274.m3u8
+#EXTINF:-1 group-title="台灣頻道",民視台灣
+http://192.168.50.176:8688/ch/36.m3u8
+#EXTINF:-1 group-title="台灣頻道",龍華日韓
+http://192.168.50.176:8688/ch/382.m3u8
+#EXTINF:-1 group-title="台灣頻道",三立綜合
+http://192.168.50.176:8688/ch/2815.m3u8
+#EXTINF:-1 group-title="台灣頻道",靖天資訊
+http://192.168.50.176:8688/ch/49.m3u8
+#EXTINF:-1 group-title="台灣頻道",中視菁采
+http://192.168.50.176:8688/ch/74.m3u8
+#EXTINF:-1 group-title="台灣頻道",TVBS精采
+http://192.168.50.176:8688/ch/66.m3u8
+#EXTINF:-1 group-title="台灣頻道",年代MUCH
+http://192.168.50.176:8688/ch/1359.m3u8
+#EXTINF:-1 group-title="台灣頻道",ELTA綜合
+http://192.168.50.176:8688/ch/1137.m3u8
+#EXTINF:-1 group-title="台灣頻道",東森購物3
+http://192.168.50.176:8688/ch/1584.m3u8
+#EXTINF:-1 group-title="台灣頻道",大立電視
+http://192.168.50.176:8688/ch/1593.m3u8
+#EXTINF:-1 group-title="台灣頻道",東森購物5
+http://192.168.50.176:8688/ch/2978.m3u8
+#EXTINF:-1 group-title="台灣頻道",亞洲旅遊
+http://192.168.50.176:8688/ch/2299.m3u8
+#EXTINF:-1 group-title="台灣頻道",MOMO親子
+http://192.168.50.176:8688/ch/2767.m3u8
+#EXTINF:-1 group-title="台灣頻道",東森戲劇
+http://192.168.50.176:8688/ch/2825.m3u8
+#EXTINF:-1 group-title="台灣頻道",東森戲劇
+http://192.168.50.176:8688/ch/321.m3u8
+#EXTINF:-1 group-title="台灣頻道",探索頻道
+http://192.168.50.176:8688/ch/2817.m3u8
+#EXTINF:-1 group-title="台灣頻道",八大戲劇
+http://192.168.50.176:8688/ch/81.m3u8
+#EXTINF:-1 group-title="台灣頻道",東森幼幼
+http://192.168.50.176:8688/ch/371.m3u8
+#EXTINF:-1 group-title="台灣頻道",東森幼幼
+http://192.168.50.176:8688/ch/2771.m3u8
+#EXTINF:-1 group-title="台灣頻道",東森新聞
+http://192.168.50.176:8688/ch/1358.m3u8
+#EXTINF:-1 group-title="台灣頻道",動物星球
+http://192.168.50.176:8688/ch/367.m3u8
+#EXTINF:-1 group-title="台灣頻道",東森電影
+http://192.168.50.176:8688/ch/2720.m3u8
+#EXTINF:-1 group-title="台灣頻道",探索亞洲
+http://192.168.50.176:8688/ch/306.m3u8
+#EXTINF:-1 group-title="台灣頻道",HBO HD
+http://192.168.50.176:8688/ch/2823.m3u8
+#EXTINF:-1 group-title="台灣頻道",HBO HD
+http://192.168.50.176:8688/ch/332.m3u8
+#EXTINF:-1 group-title="台灣頻道",探索科學
+http://192.168.50.176:8688/ch/343.m3u8
+#EXTINF:-1 group-title="台灣頻道",東森洋片
+http://192.168.50.176:8688/ch/1128.m3u8
+#EXTINF:-1 group-title="台灣頻道",CN卡通
+http://192.168.50.176:8688/ch/107.m3u8
+#EXTINF:-1 group-title="台灣頻道",壹電影
+http://192.168.50.176:8688/ch/2284.m3u8
+#EXTINF:-1 group-title="台灣頻道",好萊塢電影
+http://192.168.50.176:8688/ch/37.m3u8
+#EXTINF:-1 group-title="台灣頻道",TaiwanPlus
+http://192.168.50.176:8688/ch/327.m3u8
+#EXTINF:-1 group-title="台灣頻道",愛爾達影劇
+http://192.168.50.176:8688/ch/500.m3u8
+#EXTINF:-1 group-title="台灣頻道",TVBS新聞
+http://192.168.50.176:8688/ch/2.m3u8
+#EXTINF:-1 group-title="台灣頻道",CineMAX
+http://192.168.50.176:8688/ch/346.m3u8
+#EXTINF:-1 group-title="台灣頻道",台視綜合台
+http://192.168.50.176:8688/ch/91.m3u8
+#EXTINF:-1 group-title="台灣頻道",Eleven Sport 2
+http://192.168.50.176:8688/ch/301.m3u8
+#EXTINF:-1 group-title="台灣頻道",緯來精彩
+http://192.168.50.176:8688/ch/2280.m3u8
+#EXTINF:-1 group-title="台灣頻道",TVBS新聞
+http://192.168.50.176:8688/ch/2490.m3u8
+#EXTINF:-1 group-title="台灣頻道",EYE戲劇
+http://192.168.50.176:8688/ch/191.m3u8
+#EXTINF:-1 group-title="台灣頻道",美食星球
+http://192.168.50.176:8688/ch/3073.m3u8
+#EXTINF:-1 group-title="台灣頻道",Eleven Sport 2（備）
+http://192.168.50.176:8688/ch/3482.m3u8
+#EXTINF:-1 group-title="台灣頻道",三立戲劇
+http://192.168.50.176:8688/ch/64.m3u8
+#EXTINF:-1 group-title="台灣頻道",靖天卡通
+http://192.168.50.176:8688/ch/344.m3u8
+#EXTINF:-1 group-title="台灣頻道",美食星球
+http://192.168.50.176:8688/ch/1360.m3u8
+#EXTINF:-1 group-title="台灣頻道",Z頻道
+http://192.168.50.176:8688/ch/1130.m3u8
+#EXTINF:-1 group-title="台灣頻道",EYE旅遊
+http://192.168.50.176:8688/ch/1494.m3u8
+#EXTINF:-1 group-title="台灣頻道",華視新聞
+http://192.168.50.176:8688/ch/2424.m3u8
+#EXTINF:-1 group-title="台灣頻道",三立戲劇
+http://192.168.50.176:8688/ch/2819.m3u8
+#EXTINF:-1 group-title="台灣頻道",龍華偶像
+http://192.168.50.176:8688/ch/385.m3u8
+#EXTINF:-1 group-title="台灣頻道",博斯無限
+http://192.168.50.176:8688/ch/2797.m3u8
+#EXTINF:-1 group-title="台灣頻道",博斯無限2
+http://192.168.50.176:8688/ch/426.m3u8
+#EXTINF:-1 group-title="台灣頻道",霹靂臺灣
+http://192.168.50.176:8688/ch/1339.m3u8
+#EXTINF:-1 group-title="台灣頻道",探索動力DMAX
+http://192.168.50.176:8688/ch/335.m3u8
+#EXTINF:-1 group-title="台灣頻道",博斯無限2
+http://192.168.50.176:8688/ch/2798.m3u8
+#EXTINF:-1 group-title="台灣頻道",美亞電影
+http://192.168.50.176:8688/ch/375.m3u8
+#EXTINF:-1 group-title="台灣頻道",Globetrotter（MOD）
+http://192.168.50.176:8688/ch/3259.m3u8
+#EXTINF:-1 group-title="台灣頻道",HBOSignature
+http://192.168.50.176:8688/ch/329.m3u8
+#EXTINF:-1 group-title="台灣頻道",HBOSignature
+http://192.168.50.176:8688/ch/2824.m3u8
+#EXTINF:-1 group-title="台灣頻道",HBO Hits
+http://192.168.50.176:8688/ch/330.m3u8
+#EXTINF:-1 group-title="台灣頻道",博斯運動1
+http://192.168.50.176:8688/ch/379.m3u8
+#EXTINF:-1 group-title="台灣頻道",采昌影劇
+http://192.168.50.176:8688/ch/2804.m3u8
+#EXTINF:-1 group-title="台灣頻道",寰宇新聞台灣
+http://192.168.50.176:8688/ch/87.m3u8
+#EXTINF:-1 group-title="台灣頻道",博斯運動2
+http://192.168.50.176:8688/ch/380.m3u8
+#EXTINF:-1 group-title="台灣頻道",影迷數位電影
+http://192.168.50.176:8688/ch/2800.m3u8
+#EXTINF:-1 group-title="台灣頻道",龍華戲劇
+http://192.168.50.176:8688/ch/2796.m3u8
+#EXTINF:-1 group-title="台灣頻道",龍華經典
+http://192.168.50.176:8688/ch/100.m3u8
+#EXTINF:-1 group-title="台灣頻道",龍翔時代
+http://192.168.50.176:8688/ch/373.m3u8
+#EXTINF:-1 group-title="台灣頻道",AXN臺灣
+http://192.168.50.176:8688/ch/2816.m3u8
+#EXTINF:-1 group-title="台灣頻道",年代新聞
+http://192.168.50.176:8688/ch/1099.m3u8
+#EXTINF:-1 group-title="台灣頻道",AXN亞洲
+http://192.168.50.176:8688/ch/1066.m3u8
+#EXTINF:-1 group-title="台灣頻道",壹新聞
+http://192.168.50.176:8688/ch/2777.m3u8
+#EXTINF:-1 group-title="台灣頻道",Trill恐怖電影
+http://192.168.50.176:8688/ch/18.m3u8
+#EXTINF:-1 group-title="台灣頻道",壹新聞-2
+http://192.168.50.176:8688/ch/494.m3u8
+#EXTINF:-1 group-title="台灣頻道",龍華電影
+http://192.168.50.176:8688/ch/311.m3u8
+#EXTINF:-1 group-title="台灣頻道",華納電影
+http://192.168.50.176:8688/ch/83.m3u8
+#EXTINF:-1 group-title="台灣頻道",台視財經
+http://192.168.50.176:8688/ch/300.m3u8
+#EXTINF:-1 group-title="台灣頻道",三立国際
+http://192.168.50.176:8688/ch/2285.m3u8
+#EXTINF:-1 group-title="台灣頻道",龍華洋片
+http://192.168.50.176:8688/ch/341.m3u8
+#EXTINF:-1 group-title="新聞頻道",東森新聞
+http://192.168.50.176:8688/ch/1358.m3u8
+#EXTINF:-1 group-title="新聞頻道",中天新聞
+http://192.168.50.176:8688/ch/3493.m3u8
+#EXTINF:-1 group-title="新聞頻道",中天新聞
+http://192.168.50.176:8688/ch/1294.m3u8
+#EXTINF:-1 group-title="新聞頻道",民視新聞
+http://192.168.50.176:8688/ch/3491.m3u8
+#EXTINF:-1 group-title="新聞頻道",民視新聞-2
+http://192.168.50.176:8688/ch/2486.m3u8
+#EXTINF:-1 group-title="新聞頻道",TVBS新聞
+http://192.168.50.176:8688/ch/2.m3u8
+#EXTINF:-1 group-title="新聞頻道",TVBS新聞
+http://192.168.50.176:8688/ch/2490.m3u8
+#EXTINF:-1 group-title="新聞頻道",東森財經
+http://192.168.50.176:8688/ch/2487.m3u8
+#EXTINF:-1 group-title="新聞頻道",華視新聞
+http://192.168.50.176:8688/ch/2424.m3u8
+#EXTINF:-1 group-title="新聞頻道",台視新聞
+http://192.168.50.176:8688/ch/2493.m3u8
+#EXTINF:-1 group-title="新聞頻道",中視新聞
+http://192.168.50.176:8688/ch/3495.m3u8
+#EXTINF:-1 group-title="新聞頻道",中視新聞
+http://192.168.50.176:8688/ch/2473.m3u8
+#EXTINF:-1 group-title="新聞頻道",寰宇新聞
+http://192.168.50.176:8688/ch/2481.m3u8
+#EXTINF:-1 group-title="新聞頻道",寰宇新聞台灣
+http://192.168.50.176:8688/ch/3494.m3u8
+#EXTINF:-1 group-title="新聞頻道",寰宇新聞台灣
+http://192.168.50.176:8688/ch/87.m3u8
+#EXTINF:-1 group-title="新聞頻道",寰宇財經
+http://192.168.50.176:8688/ch/2469.m3u8
+#EXTINF:-1 group-title="新聞頻道",年代新聞
+http://192.168.50.176:8688/ch/1099.m3u8
+#EXTINF:-1 group-title="新聞頻道",壹新聞
+http://192.168.50.176:8688/ch/2777.m3u8
+#EXTINF:-1 group-title="新聞頻道",壹新聞-2
+http://192.168.50.176:8688/ch/494.m3u8
+#EXTINF:-1 group-title="新聞頻道",非凡新聞
+http://192.168.50.176:8688/ch/3236.m3u8
+#EXTINF:-1 group-title="新聞頻道",非凡新聞
+http://192.168.50.176:8688/ch/2795.m3u8
+#EXTINF:-1 group-title="新聞頻道",台視財經
+http://192.168.50.176:8688/ch/300.m3u8
+#EXTINF:-1 group-title="新聞頻道",三立国際
+http://192.168.50.176:8688/ch/2285.m3u8
+#EXTINF:-1 group-title="新聞頻道",DW德國之聲
+http://192.168.50.176:8688/ch/1059.m3u8
+#EXTINF:-1 group-title="新聞頻道",FRANCE 24 English
+http://192.168.50.176:8688/ch/2231.m3u8
+#EXTINF:-1 group-title="新聞頻道",Bloomberg Television
+http://192.168.50.176:8688/ch/1046.m3u8
+#EXTINF:-1 group-title="新聞頻道",United Nations
+http://192.168.50.176:8688/ch/184.m3u8
+#EXTINF:-1 group-title="新聞頻道",Bloomberg Politics
+http://192.168.50.176:8688/ch/1159.m3u8
+#EXTINF:-1 group-title="新聞頻道",News World
+http://192.168.50.176:8688/ch/1002.m3u8
+#EXTINF:-1 group-title="新聞頻道",TRT WORLD
+http://192.168.50.176:8688/ch/1022.m3u8
+#EXTINF:-1 group-title="新聞頻道",FRANCE 24
+http://192.168.50.176:8688/ch/1042.m3u8
+#EXTINF:-1 group-title="新聞頻道",CGTN English
+http://192.168.50.176:8688/ch/2362.m3u8
+#EXTINF:-1 group-title="新聞頻道",CBN News
+http://192.168.50.176:8688/ch/499.m3u8
+#EXTINF:-1 group-title="新聞頻道",Breaking News
+http://192.168.50.176:8688/ch/1310.m3u8
+#EXTINF:-1 group-title="新聞頻道",CGTN Documentary
+http://192.168.50.176:8688/ch/2363.m3u8
+#EXTINF:-1 group-title="影視頻道",東森戲劇
+http://192.168.50.176:8688/ch/2825.m3u8
+#EXTINF:-1 group-title="影視頻道",東森戲劇
+http://192.168.50.176:8688/ch/321.m3u8
+#EXTINF:-1 group-title="影視頻道",八大戲劇
+http://192.168.50.176:8688/ch/81.m3u8
+#EXTINF:-1 group-title="影視頻道",東森電影
+http://192.168.50.176:8688/ch/2720.m3u8
+#EXTINF:-1 group-title="影視頻道",HBO HD
+http://192.168.50.176:8688/ch/2823.m3u8
+#EXTINF:-1 group-title="影視頻道",HBO HD
+http://192.168.50.176:8688/ch/332.m3u8
+#EXTINF:-1 group-title="影視頻道",東森洋片
+http://192.168.50.176:8688/ch/1128.m3u8
+#EXTINF:-1 group-title="影視頻道",壹電影
+http://192.168.50.176:8688/ch/2284.m3u8
+#EXTINF:-1 group-title="影視頻道",好萊塢電影
+http://192.168.50.176:8688/ch/37.m3u8
+#EXTINF:-1 group-title="影視頻道",愛爾達影劇
+http://192.168.50.176:8688/ch/500.m3u8
+#EXTINF:-1 group-title="影視頻道",CineMAX
+http://192.168.50.176:8688/ch/346.m3u8
+#EXTINF:-1 group-title="影視頻道",緯來精彩
+http://192.168.50.176:8688/ch/2280.m3u8
+#EXTINF:-1 group-title="影視頻道",EYE戲劇
+http://192.168.50.176:8688/ch/191.m3u8
+#EXTINF:-1 group-title="影視頻道",三立戲劇
+http://192.168.50.176:8688/ch/64.m3u8
+#EXTINF:-1 group-title="影視頻道",三立戲劇
+http://192.168.50.176:8688/ch/2819.m3u8
+#EXTINF:-1 group-title="影視頻道",龍華偶像
+http://192.168.50.176:8688/ch/385.m3u8
+#EXTINF:-1 group-title="影視頻道",霹靂臺灣
+http://192.168.50.176:8688/ch/1339.m3u8
+#EXTINF:-1 group-title="影視頻道",美亞電影
+http://192.168.50.176:8688/ch/375.m3u8
+#EXTINF:-1 group-title="影視頻道",AMC
+http://192.168.50.176:8688/ch/84.m3u8
+#EXTINF:-1 group-title="影視頻道",HBOSignature
+http://192.168.50.176:8688/ch/329.m3u8
+#EXTINF:-1 group-title="影視頻道",HBOSignature
+http://192.168.50.176:8688/ch/2824.m3u8
+#EXTINF:-1 group-title="影視頻道",HBO Hits
+http://192.168.50.176:8688/ch/330.m3u8
+#EXTINF:-1 group-title="影視頻道",采昌影劇
+http://192.168.50.176:8688/ch/2804.m3u8
+#EXTINF:-1 group-title="影視頻道",影迷數位電影
+http://192.168.50.176:8688/ch/2800.m3u8
+#EXTINF:-1 group-title="影視頻道",龍華戲劇
+http://192.168.50.176:8688/ch/2796.m3u8
+#EXTINF:-1 group-title="影視頻道",龍華經典
+http://192.168.50.176:8688/ch/100.m3u8
+#EXTINF:-1 group-title="影視頻道",龍翔時代
+http://192.168.50.176:8688/ch/373.m3u8
+#EXTINF:-1 group-title="影視頻道",AXN臺灣
+http://192.168.50.176:8688/ch/2816.m3u8
+#EXTINF:-1 group-title="影視頻道",AXN亞洲
+http://192.168.50.176:8688/ch/1066.m3u8
+#EXTINF:-1 group-title="影視頻道",Trill恐怖電影
+http://192.168.50.176:8688/ch/18.m3u8
+#EXTINF:-1 group-title="影視頻道",龍華電影
+http://192.168.50.176:8688/ch/311.m3u8
+#EXTINF:-1 group-title="影視頻道",華納電影
+http://192.168.50.176:8688/ch/83.m3u8
+#EXTINF:-1 group-title="影視頻道",CATCHPLAY
+http://192.168.50.176:8688/ch/362.m3u8
+#EXTINF:-1 group-title="影視頻道",CHC高清電影
+http://192.168.50.176:8688/ch/1345.m3u8
+#EXTINF:-1 group-title="影視頻道",CHC動作電影
+http://192.168.50.176:8688/ch/1346.m3u8
+#EXTINF:-1 group-title="影視頻道",CHC家庭影院
+http://192.168.50.176:8688/ch/1347.m3u8
+#EXTINF:-1 group-title="影視頻道",龍華洋片
+http://192.168.50.176:8688/ch/341.m3u8
+#EXTINF:-1 group-title="影視頻道",Hi-YAH!
+http://192.168.50.176:8688/ch/489.m3u8
+#EXTINF:-1 group-title="影視頻道",RCM
+http://192.168.50.176:8688/ch/2415.m3u8
+#EXTINF:-1 group-title="影視頻道",Action Hollywood Movies
+http://192.168.50.176:8688/ch/2417.m3u8
+#EXTINF:-1 group-title="影視頻道",八大精彩
+http://192.168.50.176:8688/ch/1024.m3u8
+#EXTINF:-1 group-title="影視頻道",龍華日韓
+http://192.168.50.176:8688/ch/382.m3u8
+#EXTINF:-1 group-title="影視頻道",Gravitas Movies
+http://192.168.50.176:8688/ch/1364.m3u8
+#EXTINF:-1 group-title="體育頻道",FOX Sport 1
+http://192.168.50.176:8688/ch/2791.m3u8
+#EXTINF:-1 group-title="體育頻道",FOX Sport 2
+http://192.168.50.176:8688/ch/1132.m3u8
+#EXTINF:-1 group-title="體育頻道",Eleven Sport 2
+http://192.168.50.176:8688/ch/301.m3u8
+#EXTINF:-1 group-title="體育頻道",Eleven Sport 2（備）
+http://192.168.50.176:8688/ch/3482.m3u8
+#EXTINF:-1 group-title="體育頻道",Z頻道
+http://192.168.50.176:8688/ch/1130.m3u8
+#EXTINF:-1 group-title="體育頻道",博斯無限
+http://192.168.50.176:8688/ch/2797.m3u8
+#EXTINF:-1 group-title="體育頻道",博斯無限2
+http://192.168.50.176:8688/ch/426.m3u8
+#EXTINF:-1 group-title="體育頻道",博斯無限2
+http://192.168.50.176:8688/ch/2798.m3u8
+#EXTINF:-1 group-title="體育頻道",博斯網球
+http://192.168.50.176:8688/ch/498.m3u8
+#EXTINF:-1 group-title="體育頻道",博斯網球-備
+http://192.168.50.176:8688/ch/3290.m3u8
+#EXTINF:-1 group-title="體育頻道",博斯高球1
+http://192.168.50.176:8688/ch/377.m3u8
+#EXTINF:-1 group-title="體育頻道",博斯高球2
+http://192.168.50.176:8688/ch/378.m3u8
+#EXTINF:-1 group-title="體育頻道",博斯魅力
+http://192.168.50.176:8688/ch/175.m3u8
+#EXTINF:-1 group-title="體育頻道",博斯運動1
+http://192.168.50.176:8688/ch/379.m3u8
+#EXTINF:-1 group-title="體育頻道",博斯運動2
+http://192.168.50.176:8688/ch/380.m3u8
+#EXTINF:-1 group-title="體育頻道",歐洲體育
+http://192.168.50.176:8688/ch/1342.m3u8
+#EXTINF:-1 group-title="體育頻道",SKY SPORT NBA
+http://192.168.50.176:8688/ch/2738.m3u8
+#EXTINF:-1 group-title="體育頻道",SKY F1
+http://192.168.50.176:8688/ch/2740.m3u8
+#EXTINF:-1 group-title="體育頻道",Sky sport uno
+http://192.168.50.176:8688/ch/1597.m3u8
+#EXTINF:-1 group-title="體育頻道",MTRSPT 1
+http://192.168.50.176:8688/ch/2406.m3u8
+#EXTINF:-1 group-title="體育頻道",Sky Racing 2
+http://192.168.50.176:8688/ch/2413.m3u8
+#EXTINF:-1 group-title="體育頻道",Sky racing 1
+http://192.168.50.176:8688/ch/2414.m3u8
+#EXTINF:-1 group-title="體育頻道",mlb  network
+http://192.168.50.176:8688/ch/3251.m3u8
+#EXTINF:-1 group-title="體育頻道",SBS Sports
+http://192.168.50.176:8688/ch/2354.m3u8
+#EXTINF:-1 group-title="體育頻道",mlb  network
+http://192.168.50.176:8688/ch/3250.m3u8
+#EXTINF:-1 group-title="體育頻道",TSN 1
+http://192.168.50.176:8688/ch/1273.m3u8
+#EXTINF:-1 group-title="體育頻道",TSN 2
+http://192.168.50.176:8688/ch/1274.m3u8
+#EXTINF:-1 group-title="體育頻道",TSN 3
+http://192.168.50.176:8688/ch/1275.m3u8
+#EXTINF:-1 group-title="體育頻道",TSN 4
+http://192.168.50.176:8688/ch/1276.m3u8
+#EXTINF:-1 group-title="體育頻道",TSN 5
+http://192.168.50.176:8688/ch/1277.m3u8
+#EXTINF:-1 group-title="體育頻道",SportNet ON
+http://192.168.50.176:8688/ch/1278.m3u8
+#EXTINF:-1 group-title="體育頻道",SportNet One
+http://192.168.50.176:8688/ch/1279.m3u8
+#EXTINF:-1 group-title="體育頻道",SportNet World
+http://192.168.50.176:8688/ch/1280.m3u8
+#EXTINF:-1 group-title="體育頻道",SportNet 360
+http://192.168.50.176:8688/ch/1281.m3u8
+#EXTINF:-1 group-title="體育頻道",NBA CA
+http://192.168.50.176:8688/ch/1282.m3u8
+#EXTINF:-1 group-title="體育頻道",Astro Sp1
+http://192.168.50.176:8688/ch/444.m3u8
+#EXTINF:-1 group-title="體育頻道",J SPORTS 1
+http://192.168.50.176:8688/ch/129.m3u8
+#EXTINF:-1 group-title="體育頻道",Astro Sp2
+http://192.168.50.176:8688/ch/445.m3u8
+#EXTINF:-1 group-title="體育頻道",J SPORTS 2
+http://192.168.50.176:8688/ch/130.m3u8
+#EXTINF:-1 group-title="體育頻道",Astro Sp3
+http://192.168.50.176:8688/ch/446.m3u8
+#EXTINF:-1 group-title="體育頻道",J SPORTS 3
+http://192.168.50.176:8688/ch/131.m3u8
+#EXTINF:-1 group-title="體育頻道",Astro Sp4
+http://192.168.50.176:8688/ch/447.m3u8
+#EXTINF:-1 group-title="體育頻道",J SPORTS 4
+http://192.168.50.176:8688/ch/132.m3u8
+#EXTINF:-1 group-title="體育頻道",Game+
+http://192.168.50.176:8688/ch/61.m3u8
+#EXTINF:-1 group-title="體育頻道",BT Sport 2
+http://192.168.50.176:8688/ch/166.m3u8
+#EXTINF:-1 group-title="體育頻道",BT Sport 3
+http://192.168.50.176:8688/ch/167.m3u8
+#EXTINF:-1 group-title="體育頻道",BT Sport 1
+http://192.168.50.176:8688/ch/165.m3u8
+#EXTINF:-1 group-title="體育頻道",Sky Sports 1
+http://192.168.50.176:8688/ch/172.m3u8
+#EXTINF:-1 group-title="體育頻道",Sky Sport 2
+http://192.168.50.176:8688/ch/171.m3u8
+#EXTINF:-1 group-title="體育頻道",Sky Sport 3
+http://192.168.50.176:8688/ch/183.m3u8
+#EXTINF:-1 group-title="體育頻道",Sky Sport 4
+http://192.168.50.176:8688/ch/417.m3u8
+#EXTINF:-1 group-title="體育頻道",Sky Sport 5
+http://192.168.50.176:8688/ch/418.m3u8
+#EXTINF:-1 group-title="體育頻道",sky news hd
+http://192.168.50.176:8688/ch/2779.m3u8
+#EXTINF:-1 group-title="體育頻道",sky sports mix
+http://192.168.50.176:8688/ch/2780.m3u8
+#EXTINF:-1 group-title="體育頻道",sky sports arena
+http://192.168.50.176:8688/ch/2781.m3u8
+#EXTINF:-1 group-title="體育頻道",sky sports football
+http://192.168.50.176:8688/ch/2782.m3u8
+#EXTINF:-1 group-title="體育頻道",sky sports premier league
+http://192.168.50.176:8688/ch/2783.m3u8
+#EXTINF:-1 group-title="體育頻道",bt espn hd
+http://192.168.50.176:8688/ch/2790.m3u8
+#EXTINF:-1 group-title="體育頻道",Sky Sports F1
+http://192.168.50.176:8688/ch/182.m3u8
+#EXTINF:-1 group-title="體育頻道",cbs action
+http://192.168.50.176:8688/ch/3238.m3u8
+#EXTINF:-1 group-title="體育頻道",4seven hd
+http://192.168.50.176:8688/ch/3240.m3u8
+#EXTINF:-1 group-title="體育頻道",ESPN 1
+http://192.168.50.176:8688/ch/1182.m3u8
+#EXTINF:-1 group-title="體育頻道",itvbe
+http://192.168.50.176:8688/ch/3279.m3u8
+#EXTINF:-1 group-title="體育頻道",ESPN 1
+http://192.168.50.176:8688/ch/2788.m3u8
+#EXTINF:-1 group-title="體育頻道",5usa
+http://192.168.50.176:8688/ch/3280.m3u8
+#EXTINF:-1 group-title="體育頻道",ESPN 2
+http://192.168.50.176:8688/ch/2789.m3u8
+#EXTINF:-1 group-title="體育頻道",NBA
+http://192.168.50.176:8688/ch/1185.m3u8
+#EXTINF:-1 group-title="體育頻道",NBA-備用
+http://192.168.50.176:8688/ch/2792.m3u8
+#EXTINF:-1 group-title="體育頻道",e4p1
+http://192.168.50.176:8688/ch/3285.m3u8
+#EXTINF:-1 group-title="體育頻道",TNT
+http://192.168.50.176:8688/ch/1524.m3u8
+#EXTINF:-1 group-title="體育頻道",ACCDN
+http://192.168.50.176:8688/ch/315.m3u8
+#EXTINF:-1 group-title="體育頻道",ACCDN
+http://192.168.50.176:8688/ch/3215.m3u8
+#EXTINF:-1 group-title="體育頻道",Speed Sport 1
+http://192.168.50.176:8688/ch/3125.m3u8
+#EXTINF:-1 group-title="紀實頻道",亞洲旅遊
+http://192.168.50.176:8688/ch/2299.m3u8
+#EXTINF:-1 group-title="紀實頻道",探索頻道
+http://192.168.50.176:8688/ch/2817.m3u8
+#EXTINF:-1 group-title="紀實頻道",TLC
+http://192.168.50.176:8688/ch/2275.m3u8
+#EXTINF:-1 group-title="紀實頻道",動物星球
+http://192.168.50.176:8688/ch/367.m3u8
+#EXTINF:-1 group-title="紀實頻道",探索亞洲
+http://192.168.50.176:8688/ch/306.m3u8
+#EXTINF:-1 group-title="紀實頻道",探索科學
+http://192.168.50.176:8688/ch/343.m3u8
+#EXTINF:-1 group-title="紀實頻道",CI罪案偵查
+http://192.168.50.176:8688/ch/2303.m3u8
+#EXTINF:-1 group-title="紀實頻道",TaiwanPlus
+http://192.168.50.176:8688/ch/327.m3u8
+#EXTINF:-1 group-title="紀實頻道",台視綜合台
+http://192.168.50.176:8688/ch/91.m3u8
+#EXTINF:-1 group-title="紀實頻道",美食星球
+http://192.168.50.176:8688/ch/3073.m3u8
+#EXTINF:-1 group-title="紀實頻道",美食星球
+http://192.168.50.176:8688/ch/1360.m3u8
+#EXTINF:-1 group-title="紀實頻道",EYE旅遊
+http://192.168.50.176:8688/ch/1494.m3u8
+#EXTINF:-1 group-title="紀實頻道",探索動力DMAX
+http://192.168.50.176:8688/ch/335.m3u8
+#EXTINF:-1 group-title="紀實頻道",Globetrotter（MOD）
+http://192.168.50.176:8688/ch/3259.m3u8
+#EXTINF:-1 group-title="紀實頻道",TV5MONDE STYLE
+http://192.168.50.176:8688/ch/389.m3u8
+#EXTINF:-1 group-title="紀實頻道",FashionTV
+http://192.168.50.176:8688/ch/2287.m3u8
+#EXTINF:-1 group-title="紀實頻道",TLC Canada
+http://192.168.50.176:8688/ch/1262.m3u8
+#EXTINF:-1 group-title="紀實頻道",The Wicked Tuna
+http://192.168.50.176:8688/ch/2411.m3u8
+#EXTINF:-1 group-title="紀實頻道",Food Network Canada
+http://192.168.50.176:8688/ch/1265.m3u8
+#EXTINF:-1 group-title="紀實頻道",Wild Stuff
+http://192.168.50.176:8688/ch/2769.m3u8
+#EXTINF:-1 group-title="紀實頻道",Project Runway
+http://192.168.50.176:8688/ch/2416.m3u8
+#EXTINF:-1 group-title="紀實頻道",Come Sine With Me
+http://192.168.50.176:8688/ch/497.m3u8
+#EXTINF:-1 group-title="紀實頻道",History
+http://192.168.50.176:8688/ch/1413.m3u8
+#EXTINF:-1 group-title="紀實頻道",CCTV17
+http://192.168.50.176:8688/ch/3260.m3u8
+#EXTINF:-1 group-title="紀實頻道",Nature Time
+http://192.168.50.176:8688/ch/152.m3u8
+#EXTINF:-1 group-title="紀實頻道",TLC
+http://192.168.50.176:8688/ch/1533.m3u8
+#EXTINF:-1 group-title="紀實頻道",60 Days In
+http://192.168.50.176:8688/ch/2404.m3u8
+#EXTINF:-1 group-title="紀實頻道",History Warfare Now
+http://192.168.50.176:8688/ch/2395.m3u8
+#EXTINF:-1 group-title="紀實頻道",History 365
+http://192.168.50.176:8688/ch/2397.m3u8
+#EXTINF:-1 group-title="少兒頻道",MOMO親子
+http://192.168.50.176:8688/ch/2767.m3u8
+#EXTINF:-1 group-title="少兒頻道",東森幼幼
+http://192.168.50.176:8688/ch/371.m3u8
+#EXTINF:-1 group-title="少兒頻道",東森幼幼
+http://192.168.50.176:8688/ch/2771.m3u8
+#EXTINF:-1 group-title="少兒頻道",CN卡通
+http://192.168.50.176:8688/ch/107.m3u8
+#EXTINF:-1 group-title="少兒頻道",Animax
+http://192.168.50.176:8688/ch/59.m3u8
+#EXTINF:-1 group-title="少兒頻道",靖天卡通
+http://192.168.50.176:8688/ch/344.m3u8
+#EXTINF:-1 group-title="少兒頻道",Treehouse
+http://192.168.50.176:8688/ch/55.m3u8
+#EXTINF:-1 group-title="少兒頻道",Nickj
+http://192.168.50.176:8688/ch/53.m3u8
+#EXTINF:-1 group-title="少兒頻道",Boomerang
+http://192.168.50.176:8688/ch/57.m3u8
+#EXTINF:-1 group-title="少兒頻道",Aniplus Asia
+http://192.168.50.176:8688/ch/3219.m3u8
+#EXTINF:-1 group-title="少兒頻道",CCTV14
+http://192.168.50.176:8688/ch/214.m3u8
+#EXTINF:-1 group-title="少兒頻道",CCTV14
+http://192.168.50.176:8688/ch/2826.m3u8
+#EXTINF:-1 group-title="音樂宗教",CBN News
+http://192.168.50.176:8688/ch/499.m3u8
+#EXTINF:-1 group-title="音樂宗教",Mezzo Live
+http://192.168.50.176:8688/ch/60.m3u8
+#EXTINF:-1 group-title="音樂宗教",Trace Urban
+http://192.168.50.176:8688/ch/1005.m3u8
+#EXTINF:-1 group-title="音樂宗教",唯心電視
+http://192.168.50.176:8688/ch/1150.m3u8
+#EXTINF:-1 group-title="音樂宗教",人間衛視
+http://192.168.50.176:8688/ch/101.m3u8
+#EXTINF:-1 group-title="音樂宗教",佛衛慈悲台
+http://192.168.50.176:8688/ch/1306.m3u8
+#EXTINF:-1 group-title="音樂宗教",生命電視
+http://192.168.50.176:8688/ch/1124.m3u8
+#EXTINF:-1 group-title="音樂宗教",華藏電視
+http://192.168.50.176:8688/ch/1053.m3u8
+#EXTINF:-1 group-title="音樂宗教",CGN
+http://192.168.50.176:8688/ch/323.m3u8
+#EXTINF:-1 group-title="音樂宗教",Firstlight
+http://192.168.50.176:8688/ch/2409.m3u8
+#EXTINF:-1 group-title="音樂宗教",Spirit TV
+http://192.168.50.176:8688/ch/3124.m3u8
+#EXTINF:-1 group-title="音樂宗教",GOD TV
+http://192.168.50.176:8688/ch/48.m3u8
+#EXTINF:-1 group-title="大陸頻道",CGTN English
+http://192.168.50.176:8688/ch/2362.m3u8
+#EXTINF:-1 group-title="大陸頻道",CGTN Documentary
+http://192.168.50.176:8688/ch/2363.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV1
+http://192.168.50.176:8688/ch/2305.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV1
+http://192.168.50.176:8688/ch/200.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV2
+http://192.168.50.176:8688/ch/201.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV3
+http://192.168.50.176:8688/ch/202.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV3
+http://192.168.50.176:8688/ch/2808.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV4
+http://192.168.50.176:8688/ch/203.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV4
+http://192.168.50.176:8688/ch/2764.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV5plus
+http://192.168.50.176:8688/ch/205.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV5plus
+http://192.168.50.176:8688/ch/2759.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV5備
+http://192.168.50.176:8688/ch/204.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV6
+http://192.168.50.176:8688/ch/206.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV6
+http://192.168.50.176:8688/ch/2758.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV7
+http://192.168.50.176:8688/ch/207.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV7
+http://192.168.50.176:8688/ch/2757.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV8
+http://192.168.50.176:8688/ch/208.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV8
+http://192.168.50.176:8688/ch/2756.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV9
+http://192.168.50.176:8688/ch/2308.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV10
+http://192.168.50.176:8688/ch/210.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV11
+http://192.168.50.176:8688/ch/2809.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV11
+http://192.168.50.176:8688/ch/211.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV12
+http://192.168.50.176:8688/ch/212.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV12
+http://192.168.50.176:8688/ch/2755.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV13
+http://192.168.50.176:8688/ch/213.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV13
+http://192.168.50.176:8688/ch/2754.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV14
+http://192.168.50.176:8688/ch/214.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV14
+http://192.168.50.176:8688/ch/2826.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV15
+http://192.168.50.176:8688/ch/215.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV16
+http://192.168.50.176:8688/ch/2821.m3u8
+#EXTINF:-1 group-title="大陸頻道",CCTV17
+http://192.168.50.176:8688/ch/3260.m3u8
+#EXTINF:-1 group-title="大陸頻道",浙江卫视
+http://192.168.50.176:8688/ch/217.m3u8
+#EXTINF:-1 group-title="大陸頻道",江苏卫视
+http://192.168.50.176:8688/ch/218.m3u8
+#EXTINF:-1 group-title="大陸頻道",江苏卫视
+http://192.168.50.176:8688/ch/2829.m3u8
+#EXTINF:-1 group-title="大陸頻道",南方卫视
+http://192.168.50.176:8688/ch/219.m3u8
+#EXTINF:-1 group-title="大陸頻道",北京卫视
+http://192.168.50.176:8688/ch/220.m3u8
+#EXTINF:-1 group-title="大陸頻道",北京衛視
+http://192.168.50.176:8688/ch/221.m3u8
+#EXTINF:-1 group-title="大陸頻道",广东卫视
+http://192.168.50.176:8688/ch/1499.m3u8
+#EXTINF:-1 group-title="大陸頻道",广州电视
+http://192.168.50.176:8688/ch/231.m3u8
+#EXTINF:-1 group-title="大陸頻道",东方卫视
+http://192.168.50.176:8688/ch/224.m3u8
+#EXTINF:-1 group-title="大陸頻道",河南卫视
+http://192.168.50.176:8688/ch/225.m3u8
+#EXTINF:-1 group-title="大陸頻道",湖南卫视
+http://192.168.50.176:8688/ch/3228.m3u8
+#EXTINF:-1 group-title="大陸頻道",湖南卫视
+http://192.168.50.176:8688/ch/226.m3u8
+#EXTINF:-1 group-title="大陸頻道",湖北卫视
+http://192.168.50.176:8688/ch/3229.m3u8
+#EXTINF:-1 group-title="大陸頻道",湖北卫视
+http://192.168.50.176:8688/ch/227.m3u8
+#EXTINF:-1 group-title="大陸頻道",东南卫视
+http://192.168.50.176:8688/ch/228.m3u8
+#EXTINF:-1 group-title="大陸頻道",辽宁卫视
+http://192.168.50.176:8688/ch/229.m3u8
+#EXTINF:-1 group-title="大陸頻道",深圳卫视
+http://192.168.50.176:8688/ch/230.m3u8
+#EXTINF:-1 group-title="大陸頻道",深圳卫视
+http://192.168.50.176:8688/ch/3230.m3u8
+#EXTINF:-1 group-title="大陸頻道",安徽卫视
+http://192.168.50.176:8688/ch/232.m3u8
+#EXTINF:-1 group-title="大陸頻道",安徽卫视
+http://192.168.50.176:8688/ch/2830.m3u8
+#EXTINF:-1 group-title="大陸頻道",四川卫视
+http://192.168.50.176:8688/ch/233.m3u8
+#EXTINF:-1 group-title="大陸頻道",山东卫视
+http://192.168.50.176:8688/ch/234.m3u8
+#EXTINF:-1 group-title="大陸頻道",天津衛視
+http://192.168.50.176:8688/ch/1093.m3u8
+#EXTINF:-1 group-title="大陸頻道",江西卫视
+http://192.168.50.176:8688/ch/1097.m3u8
+#EXTINF:-1 group-title="大陸頻道",面包台
+http://192.168.50.176:8688/ch/1370.m3u8
+#EXTINF:-1 group-title="にっぽん",フジone
+http://192.168.50.176:8688/ch/2300.m3u8
+#EXTINF:-1 group-title="にっぽん",フジ two
+http://192.168.50.176:8688/ch/2301.m3u8
+#EXTINF:-1 group-title="にっぽん",フジ next
+http://192.168.50.176:8688/ch/2750.m3u8
+#EXTINF:-1 group-title="にっぽん",テレ朝チャンネル2
+http://192.168.50.176:8688/ch/2344.m3u8
+#EXTINF:-1 group-title="にっぽん",スポーツライブ＋
+http://192.168.50.176:8688/ch/2343.m3u8
+#EXTINF:-1 group-title="にっぽん",読売テレビ
+http://192.168.50.176:8688/ch/198.m3u8
+#EXTINF:-1 group-title="にっぽん",関西テレビ
+http://192.168.50.176:8688/ch/235.m3u8
+#EXTINF:-1 group-title="にっぽん",BS日テレ
+http://192.168.50.176:8688/ch/240.m3u8
+#EXTINF:-1 group-title="にっぽん",BS朝日
+http://192.168.50.176:8688/ch/241.m3u8
+#EXTINF:-1 group-title="にっぽん",SHOP
+http://192.168.50.176:8688/ch/3214.m3u8
+#EXTINF:-1 group-title="にっぽん",BSテレビ東京
+http://192.168.50.176:8688/ch/243.m3u8
+#EXTINF:-1 group-title="にっぽん",BSフジ
+http://192.168.50.176:8688/ch/244.m3u8
+#EXTINF:-1 group-title="にっぽん",旅チャンネル
+http://192.168.50.176:8688/ch/2304.m3u8
+#EXTINF:-1 group-title="にっぽん",TOKYO MX 1
+http://192.168.50.176:8688/ch/2204.m3u8
+#EXTINF:-1 group-title="にっぽん",TOKYO MX 2
+http://192.168.50.176:8688/ch/2205.m3u8
+#EXTINF:-1 group-title="にっぽん",TV Tokyo
+http://192.168.50.176:8688/ch/123.m3u8
+#EXTINF:-1 group-title="にっぽん",J SPORTS 1
+http://192.168.50.176:8688/ch/129.m3u8
+#EXTINF:-1 group-title="にっぽん",J SPORTS 2
+http://192.168.50.176:8688/ch/130.m3u8
+#EXTINF:-1 group-title="にっぽん",J SPORTS 3
+http://192.168.50.176:8688/ch/131.m3u8
+#EXTINF:-1 group-title="にっぽん",J SPORTS 4
+http://192.168.50.176:8688/ch/132.m3u8
+#EXTINF:-1 group-title="にっぽん",ABC朝日
+http://192.168.50.176:8688/ch/127.m3u8
+#EXTINF:-1 group-title="にっぽん",テレビ東京
+http://192.168.50.176:8688/ch/2202.m3u8
+#EXTINF:-1 group-title="にっぽん",フジテレビ
+http://192.168.50.176:8688/ch/2203.m3u8
+#EXTINF:-1 group-title="にっぽん",大阪TV
+http://192.168.50.176:8688/ch/126.m3u8
+#EXTINF:-1 group-title="にっぽん",WOWOWLive
+http://192.168.50.176:8688/ch/133.m3u8
+#EXTINF:-1 group-title="にっぽん",WOWOWPrime
+http://192.168.50.176:8688/ch/134.m3u8
+#EXTINF:-1 group-title="にっぽん",WOWOWCinema
+http://192.168.50.176:8688/ch/135.m3u8
+#EXTINF:-1 group-title="にっぽん",日本テレビ
+http://192.168.50.176:8688/ch/119.m3u8
+#EXTINF:-1 group-title="にっぽん",ゴルフネットワーク
+http://192.168.50.176:8688/ch/249.m3u8
+#EXTINF:-1 group-title="にっぽん",GAORA SPORTS
+http://192.168.50.176:8688/ch/296.m3u8
+#EXTINF:-1 group-title="にっぽん",TBS
+http://192.168.50.176:8688/ch/124.m3u8
+#EXTINF:-1 group-title="にっぽん",TBS
+http://192.168.50.176:8688/ch/2201.m3u8
+#EXTINF:-1 group-title="にっぽん",アニマックス
+http://192.168.50.176:8688/ch/139.m3u8
+#EXTINF:-1 group-title="にっぽん",グリーンチャンネル
+http://192.168.50.176:8688/ch/140.m3u8
+#EXTINF:-1 group-title="にっぽん",キッズステーション
+http://192.168.50.176:8688/ch/289.m3u8
+#EXTINF:-1 group-title="にっぽん",MUSIC ON! TV
+http://192.168.50.176:8688/ch/288.m3u8
+#EXTINF:-1 group-title="にっぽん",QVCライブ
+http://192.168.50.176:8688/ch/2218.m3u8
+#EXTINF:-1 group-title="にっぽん",BS日本映画専門Ch
+http://192.168.50.176:8688/ch/2219.m3u8
+#EXTINF:-1 group-title="にっぽん",Discovery Japan
+http://192.168.50.176:8688/ch/290.m3u8
+#EXTINF:-1 group-title="にっぽん",衛星劇場
+http://192.168.50.176:8688/ch/2345.m3u8
+#EXTINF:-1 group-title="にっぽん",日テレG＋
+http://192.168.50.176:8688/ch/2434.m3u8
+#EXTINF:-1 group-title="にっぽん",BS-富士
+http://192.168.50.176:8688/ch/2919.m3u8
+#EXTINF:-1 group-title="にっぽん",フジテレビ富士
+http://192.168.50.176:8688/ch/2920.m3u8
+#EXTINF:-1 group-title="にっぽん",テレビ朝日
+http://192.168.50.176:8688/ch/2921.m3u8
+#EXTINF:-1 group-title="にっぽん",テレビ東京
+http://192.168.50.176:8688/ch/2922.m3u8
+#EXTINF:-1 group-title="にっぽん",日本テレビ
+http://192.168.50.176:8688/ch/2923.m3u8
+#EXTINF:-1 group-title="にっぽん",スター・チャンネル
+http://192.168.50.176:8688/ch/3210.m3u8
+#EXTINF:-1 group-title="にっぽん",BS朝日
+http://192.168.50.176:8688/ch/3213.m3u8
+#EXTINF:-1 group-title="한국",KBS1
+http://192.168.50.176:8688/ch/2752.m3u8
+#EXTINF:-1 group-title="한국",KBS2
+http://192.168.50.176:8688/ch/2753.m3u8
+#EXTINF:-1 group-title="한국",SBS
+http://192.168.50.176:8688/ch/252.m3u8
+#EXTINF:-1 group-title="한국",MBC드라마넷
+http://192.168.50.176:8688/ch/2349.m3u8
+#EXTINF:-1 group-title="한국",CGN AMERICA
+http://192.168.50.176:8688/ch/365.m3u8
+#EXTINF:-1 group-title="한국",I.NET
+http://192.168.50.176:8688/ch/2351.m3u8
+#EXTINF:-1 group-title="한국",SkySports
+http://192.168.50.176:8688/ch/2352.m3u8
+#EXTINF:-1 group-title="한국",KBSN Sports
+http://192.168.50.176:8688/ch/2353.m3u8
+#EXTINF:-1 group-title="한국",SBS Sports
+http://192.168.50.176:8688/ch/2354.m3u8
+#EXTINF:-1 group-title="한국",FTV
+http://192.168.50.176:8688/ch/2355.m3u8
+#EXTINF:-1 group-title="한국",바둑TV
+http://192.168.50.176:8688/ch/2356.m3u8
+#EXTINF:-1 group-title="한국",FTV
+http://192.168.50.176:8688/ch/2905.m3u8
+#EXTINF:-1 group-title="한국",OCN Thrills
+http://192.168.50.176:8688/ch/2357.m3u8
+#EXTINF:-1 group-title="한국",OBS
+http://192.168.50.176:8688/ch/2359.m3u8
+#EXTINF:-1 group-title="한국",투니버스Tooniverse 39
+http://192.168.50.176:8688/ch/2360.m3u8
+#EXTINF:-1 group-title="한국",연변위성
+http://192.168.50.176:8688/ch/2361.m3u8
+#EXTINF:-1 group-title="한국",MBC
+http://192.168.50.176:8688/ch/3106.m3u8
+#EXTINF:-1 group-title="한국",MBN
+http://192.168.50.176:8688/ch/257.m3u8
+#EXTINF:-1 group-title="한국",Mnet
+http://192.168.50.176:8688/ch/3203.m3u8
+#EXTINF:-1 group-title="한국",MBN
+http://192.168.50.176:8688/ch/3197.m3u8
+#EXTINF:-1 group-title="한국",MBC스포츠
+http://192.168.50.176:8688/ch/265.m3u8
+#EXTINF:-1 group-title="한국",JTBC골프
+http://192.168.50.176:8688/ch/268.m3u8
+#EXTINF:-1 group-title="한국",JTBC-備用
+http://192.168.50.176:8688/ch/3108.m3u8
+#EXTINF:-1 group-title="한국",tvN
+http://192.168.50.176:8688/ch/1154.m3u8
+#EXTINF:-1 group-title="한국",OCN
+http://192.168.50.176:8688/ch/488.m3u8
+#EXTINF:-1 group-title="한국",iNet
+http://192.168.50.176:8688/ch/490.m3u8
+#EXTINF:-1 group-title="한국",Spotv
+http://192.168.50.176:8688/ch/266.m3u8
+#EXTINF:-1 group-title="한국",Spotv2
+http://192.168.50.176:8688/ch/267.m3u8
+#EXTINF:-1 group-title="한국",CGNTV
+http://192.168.50.176:8688/ch/2911.m3u8
+#EXTINF:-1 group-title="한국",Spotv2 NO2
+http://192.168.50.176:8688/ch/3511.m3u8
+#EXTINF:-1 group-title="한국",SBS골프
+http://192.168.50.176:8688/ch/486.m3u8
+#EXTINF:-1 group-title="한국",TV Chosun
+http://192.168.50.176:8688/ch/3109.m3u8
+#EXTINF:-1 group-title="한국",Arirang TV
+http://192.168.50.176:8688/ch/256.m3u8
+#EXTINF:-1 group-title="한국",Mnet
+http://192.168.50.176:8688/ch/1136.m3u8
+#EXTINF:-1 group-title="한국",MBCevery1
+http://192.168.50.176:8688/ch/476.m3u8
+#EXTINF:-1 group-title="한국",Tconvers
+http://192.168.50.176:8688/ch/1134.m3u8
+#EXTINF:-1 group-title="한국",KBC
+http://192.168.50.176:8688/ch/1307.m3u8
+#EXTINF:-1 group-title="한국",EBS1
+http://192.168.50.176:8688/ch/2439.m3u8
+#EXTINF:-1 group-title="한국",EBS2
+http://192.168.50.176:8688/ch/3006.m3u8
+#EXTINF:-1 group-title="한국",EBS KIDS
+http://192.168.50.176:8688/ch/3007.m3u8
+#EXTINF:-1 group-title="한국",EBS PLUS1
+http://192.168.50.176:8688/ch/3008.m3u8
+#EXTINF:-1 group-title="한국",EBS PLUS2
+http://192.168.50.176:8688/ch/3009.m3u8
+#EXTINF:-1 group-title="한국",EBSe
+http://192.168.50.176:8688/ch/3010.m3u8
+#EXTINF:-1 group-title="한국",tvN Show
+http://192.168.50.176:8688/ch/1020.m3u8
+#EXTINF:-1 group-title="한국",Inet TV
+http://192.168.50.176:8688/ch/263.m3u8
+#EXTINF:-1 group-title="한국",Tooniverse
+http://192.168.50.176:8688/ch/1100.m3u8
+#EXTINF:-1 group-title="한국",SPOTV2
+http://192.168.50.176:8688/ch/250.m3u8
+#EXTINF:-1 group-title="한국",KBSN Sports
+http://192.168.50.176:8688/ch/174.m3u8
+#EXTINF:-1 group-title="한국",TVBaduk
+http://192.168.50.176:8688/ch/2906.m3u8
+#EXTINF:-1 group-title="한국",Channel China
+http://192.168.50.176:8688/ch/2907.m3u8
+#EXTINF:-1 group-title="한국",SKY Sports
+http://192.168.50.176:8688/ch/2910.m3u8
+#EXTINF:-1 group-title="한국",tvN Sports
+http://192.168.50.176:8688/ch/2931.m3u8
+#EXTINF:-1 group-title="한국",대교 어린이
+http://192.168.50.176:8688/ch/260.m3u8
+#EXTINF:-1 group-title="한국",Smithsonian
+http://192.168.50.176:8688/ch/2934.m3u8
+#EXTINF:-1 group-title="한국",Kids Talk Talk
+http://192.168.50.176:8688/ch/1582.m3u8
+#EXTINF:-1 group-title="한국",SPOTV
+http://192.168.50.176:8688/ch/3080.m3u8
+#EXTINF:-1 group-title="한국",Channel A
+http://192.168.50.176:8688/ch/3204.m3u8
+#EXTINF:-1 group-title="한국",SBS Golf
+http://192.168.50.176:8688/ch/3170.m3u8
+#EXTINF:-1 group-title="한국",JTBC Golf&Sports
+http://192.168.50.176:8688/ch/3198.m3u8
+#EXTINF:-1 group-title="한국",CHING
+http://192.168.50.176:8688/ch/3081.m3u8
+#EXTINF:-1 group-title="한국",CATCH ON2
+http://192.168.50.176:8688/ch/3200.m3u8
+#EXTINF:-1 group-title="한국",NOW[미드]
+http://192.168.50.176:8688/ch/3166.m3u8
+#EXTINF:-1 group-title="한국",SCREEN
+http://192.168.50.176:8688/ch/3153.m3u8
+#EXTINF:-1 group-title="한국",AXN[미드]
+http://192.168.50.176:8688/ch/3168.m3u8
+#EXTINF:-1 group-title="한국",SBS BIZ
+http://192.168.50.176:8688/ch/3201.m3u8
+#EXTINF:-1 group-title="한국",SBS
+http://192.168.50.176:8688/ch/3107.m3u8
+#EXTINF:-1 group-title="한국",TV Chosun 2
+http://192.168.50.176:8688/ch/3202.m3u8
+#EXTINF:-1 group-title="한국",CPBC
+http://192.168.50.176:8688/ch/3083.m3u8
+#EXTINF:-1 group-title="한국",CTS
+http://192.168.50.176:8688/ch/3084.m3u8
+#EXTINF:-1 group-title="한국",OCN Movies
+http://192.168.50.176:8688/ch/3165.m3u8
+#EXTINF:-1 group-title="한국",SPOTV ON1
+http://192.168.50.176:8688/ch/3104.m3u8
+#EXTINF:-1 group-title="한국",KBS1
+http://192.168.50.176:8688/ch/3086.m3u8
+#EXTINF:-1 group-title="한국",SPOTV ON2
+http://192.168.50.176:8688/ch/3105.m3u8
+#EXTINF:-1 group-title="한국",KBS2
+http://192.168.50.176:8688/ch/3075.m3u8
+#EXTINF:-1 group-title="한국",Discovery
+http://192.168.50.176:8688/ch/3196.m3u8
+#EXTINF:-1 group-title="美國頻道",CNN
+http://192.168.50.176:8688/ch/1507.m3u8
+#EXTINF:-1 group-title="美國頻道",ABC News
+http://192.168.50.176:8688/ch/1516.m3u8
+#EXTINF:-1 group-title="美國頻道",Newsmax2
+http://192.168.50.176:8688/ch/156.m3u8
+#EXTINF:-1 group-title="美國頻道",FOX Weather
+http://192.168.50.176:8688/ch/2742.m3u8
+#EXTINF:-1 group-title="美國頻道",mlb  network
+http://192.168.50.176:8688/ch/3251.m3u8
+#EXTINF:-1 group-title="美國頻道",TLC
+http://192.168.50.176:8688/ch/1206.m3u8
+#EXTINF:-1 group-title="美國頻道",FOX
+http://192.168.50.176:8688/ch/1218.m3u8
+#EXTINF:-1 group-title="美國頻道",mlb  network
+http://192.168.50.176:8688/ch/3250.m3u8
+#EXTINF:-1 group-title="美國頻道",coking chan
+http://192.168.50.176:8688/ch/3233.m3u8
+#EXTINF:-1 group-title="美國頻道",Msnbc
+http://192.168.50.176:8688/ch/1541.m3u8
+#EXTINF:-1 group-title="美國頻道",NBC
+http://192.168.50.176:8688/ch/1509.m3u8
+#EXTINF:-1 group-title="美國頻道",NBC
+http://192.168.50.176:8688/ch/1217.m3u8
+#EXTINF:-1 group-title="美國頻道",Fox Business
+http://192.168.50.176:8688/ch/1511.m3u8
+#EXTINF:-1 group-title="美國頻道",E!
+http://192.168.50.176:8688/ch/1222.m3u8
+#EXTINF:-1 group-title="美國頻道",Hbo East
+http://192.168.50.176:8688/ch/1513.m3u8
+#EXTINF:-1 group-title="美國頻道",HBO Signature
+http://192.168.50.176:8688/ch/1112.m3u8
+#EXTINF:-1 group-title="美國頻道",Tennis chan（備）
+http://192.168.50.176:8688/ch/3235.m3u8
+#EXTINF:-1 group-title="美國頻道",law and crime
+http://192.168.50.176:8688/ch/1540.m3u8
+#EXTINF:-1 group-title="美國頻道",MTV
+http://192.168.50.176:8688/ch/1546.m3u8
+#EXTINF:-1 group-title="美國頻道",CNBC
+http://192.168.50.176:8688/ch/1555.m3u8
+#EXTINF:-1 group-title="美國頻道",Showtime
+http://192.168.50.176:8688/ch/1568.m3u8
+#EXTINF:-1 group-title="美國頻道",StarZ
+http://192.168.50.176:8688/ch/1569.m3u8
+#EXTINF:-1 group-title="美國頻道",Atlanta
+http://192.168.50.176:8688/ch/1055.m3u8
+#EXTINF:-1 group-title="美國頻道",Panama City
+http://192.168.50.176:8688/ch/1056.m3u8
+#EXTINF:-1 group-title="美國頻道",Pawleys Island
+http://192.168.50.176:8688/ch/1057.m3u8
+#EXTINF:-1 group-title="美國頻道",HGTV
+http://192.168.50.176:8688/ch/1538.m3u8
+#EXTINF:-1 group-title="美國頻道",IFC
+http://192.168.50.176:8688/ch/1362.m3u8
+#EXTINF:-1 group-title="美國頻道",bt espn hd
+http://192.168.50.176:8688/ch/2790.m3u8
+#EXTINF:-1 group-title="美國頻道",Fight Box
+http://192.168.50.176:8688/ch/1365.m3u8
+#EXTINF:-1 group-title="美國頻道",WABC
+http://192.168.50.176:8688/ch/3264.m3u8
+#EXTINF:-1 group-title="美國頻道",Outdoor
+http://192.168.50.176:8688/ch/1368.m3u8
+#EXTINF:-1 group-title="美國頻道",WGN
+http://192.168.50.176:8688/ch/1372.m3u8
+#EXTINF:-1 group-title="美國頻道",5 Star Max
+http://192.168.50.176:8688/ch/1174.m3u8
+#EXTINF:-1 group-title="美國頻道",MoreMax
+http://192.168.50.176:8688/ch/1176.m3u8
+#EXTINF:-1 group-title="美國頻道",TCM
+http://192.168.50.176:8688/ch/1180.m3u8
+#EXTINF:-1 group-title="美國頻道",Starz in Black
+http://192.168.50.176:8688/ch/1181.m3u8
+#EXTINF:-1 group-title="美國頻道",ESPN 1
+http://192.168.50.176:8688/ch/1182.m3u8
+#EXTINF:-1 group-title="美國頻道",ESPN 1
+http://192.168.50.176:8688/ch/2788.m3u8
+#EXTINF:-1 group-title="美國頻道",ESPN 2
+http://192.168.50.176:8688/ch/2789.m3u8
+#EXTINF:-1 group-title="美國頻道",NBA
+http://192.168.50.176:8688/ch/1185.m3u8
+#EXTINF:-1 group-title="美國頻道",NBA-備用
+http://192.168.50.176:8688/ch/2792.m3u8
+#EXTINF:-1 group-title="美國頻道",Fight network
+http://192.168.50.176:8688/ch/1527.m3u8
+#EXTINF:-1 group-title="美國頻道",NFL Network
+http://192.168.50.176:8688/ch/1189.m3u8
+#EXTINF:-1 group-title="美國頻道",Food network 美
+http://192.168.50.176:8688/ch/1526.m3u8
+#EXTINF:-1 group-title="美國頻道",Cartoon Network US
+http://192.168.50.176:8688/ch/1211.m3u8
+#EXTINF:-1 group-title="美國頻道",Diy network
+http://192.168.50.176:8688/ch/1528.m3u8
+#EXTINF:-1 group-title="美國頻道",Golf
+http://192.168.50.176:8688/ch/1190.m3u8
+#EXTINF:-1 group-title="美國頻道",NBC Golf
+http://192.168.50.176:8688/ch/1539.m3u8
+#EXTINF:-1 group-title="美國頻道",UFC PASS
+http://192.168.50.176:8688/ch/1192.m3u8
+#EXTINF:-1 group-title="美國頻道",Bein Sports USA
+http://192.168.50.176:8688/ch/1195.m3u8
+#EXTINF:-1 group-title="美國頻道",ESPN U
+http://192.168.50.176:8688/ch/1196.m3u8
+#EXTINF:-1 group-title="美國頻道",Discovery Channel
+http://192.168.50.176:8688/ch/1198.m3u8
+#EXTINF:-1 group-title="美國頻道",SMITHSONIAN
+http://192.168.50.176:8688/ch/1205.m3u8
+#EXTINF:-1 group-title="美國頻道",Nick Junior
+http://192.168.50.176:8688/ch/1213.m3u8
+#EXTINF:-1 group-title="美國頻道",KCBS（原CBS）
+http://192.168.50.176:8688/ch/1219.m3u8
+#EXTINF:-1 group-title="美國頻道",WE TV
+http://192.168.50.176:8688/ch/1229.m3u8
+#EXTINF:-1 group-title="美國頻道",VH-1
+http://192.168.50.176:8688/ch/1233.m3u8
+#EXTINF:-1 group-title="美國頻道",OWN US
+http://192.168.50.176:8688/ch/1235.m3u8
+#EXTINF:-1 group-title="美國頻道",GSN
+http://192.168.50.176:8688/ch/1236.m3u8
+#EXTINF:-1 group-title="美國頻道",TVG
+http://192.168.50.176:8688/ch/1543.m3u8
+#EXTINF:-1 group-title="美國頻道",BabyTV
+http://192.168.50.176:8688/ch/1241.m3u8
+#EXTINF:-1 group-title="美國頻道",The Weather Nation
+http://192.168.50.176:8688/ch/1105.m3u8
+#EXTINF:-1 group-title="美國頻道",Cinemax
+http://192.168.50.176:8688/ch/1518.m3u8
+#EXTINF:-1 group-title="美國頻道",History
+http://192.168.50.176:8688/ch/1530.m3u8
+#EXTINF:-1 group-title="美國頻道",Bloomberg
+http://192.168.50.176:8688/ch/1107.m3u8
+#EXTINF:-1 group-title="美國頻道",Fox News
+http://192.168.50.176:8688/ch/1510.m3u8
+#EXTINF:-1 group-title="美國頻道",Fox News（備）
+http://192.168.50.176:8688/ch/3263.m3u8
+#EXTINF:-1 group-title="美國頻道",Travel chan
+http://192.168.50.176:8688/ch/1515.m3u8
+#EXTINF:-1 group-title="美國頻道",Discovery
+http://192.168.50.176:8688/ch/1529.m3u8
+#EXTINF:-1 group-title="美國頻道",NHL net
+http://192.168.50.176:8688/ch/1534.m3u8
+#EXTINF:-1 group-title="美國頻道",ShowCase US
+http://192.168.50.176:8688/ch/1116.m3u8
+#EXTINF:-1 group-title="美國頻道",Starz Comedy
+http://192.168.50.176:8688/ch/1118.m3u8
+#EXTINF:-1 group-title="美國頻道",Starz Edge
+http://192.168.50.176:8688/ch/1119.m3u8
+#EXTINF:-1 group-title="美國頻道",Starz Kids Family
+http://192.168.50.176:8688/ch/1120.m3u8
+#EXTINF:-1 group-title="美國頻道",World Fishing net
+http://192.168.50.176:8688/ch/1531.m3u8
+#EXTINF:-1 group-title="美國頻道",Starz Encore
+http://192.168.50.176:8688/ch/1121.m3u8
+#EXTINF:-1 group-title="美國頻道",Starz Encore Westerns
+http://192.168.50.176:8688/ch/1122.m3u8
+#EXTINF:-1 group-title="美國頻道",Bravo
+http://192.168.50.176:8688/ch/1525.m3u8
+#EXTINF:-1 group-title="美國頻道",Babytv
+http://192.168.50.176:8688/ch/1522.m3u8
+#EXTINF:-1 group-title="美國頻道",CBS2-WBBM-TV
+http://192.168.50.176:8688/ch/2822.m3u8
+#EXTINF:-1 group-title="美國頻道",woai
+http://192.168.50.176:8688/ch/2430.m3u8
+#EXTINF:-1 group-title="美國頻道",TLC
+http://192.168.50.176:8688/ch/1533.m3u8
+#EXTINF:-1 group-title="美國頻道",TNT
+http://192.168.50.176:8688/ch/1524.m3u8
+#EXTINF:-1 group-title="美國頻道",ksat12
+http://192.168.50.176:8688/ch/2428.m3u8
+#EXTINF:-1 group-title="美國頻道",Syfy
+http://192.168.50.176:8688/ch/1537.m3u8
+#EXTINF:-1 group-title="美國頻道",ACCDN
+http://192.168.50.176:8688/ch/315.m3u8
+#EXTINF:-1 group-title="美國頻道",ACCDN
+http://192.168.50.176:8688/ch/3215.m3u8
+#EXTINF:-1 group-title="美國頻道",AMG TV
+http://192.168.50.176:8688/ch/3218.m3u8
+#EXTINF:-1 group-title="美國頻道",60 Days In
+http://192.168.50.176:8688/ch/2404.m3u8
+#EXTINF:-1 group-title="美國頻道",Free Speech TV
+http://192.168.50.176:8688/ch/1503.m3u8
+#EXTINF:-1 group-title="美國頻道",Spirit TV
+http://192.168.50.176:8688/ch/3124.m3u8
+#EXTINF:-1 group-title="美國頻道",Speed Sport 1
+http://192.168.50.176:8688/ch/3125.m3u8
+#EXTINF:-1 group-title="美國頻道",AABC TV
+http://192.168.50.176:8688/ch/3127.m3u8
+#EXTINF:-1 group-title="美國頻道",Go2Travel
+http://192.168.50.176:8688/ch/2347.m3u8
+#EXTINF:-1 group-title="美國頻道",GOD TV
+http://192.168.50.176:8688/ch/48.m3u8
+#EXTINF:-1 group-title="美國頻道",Gravitas Movies
+http://192.168.50.176:8688/ch/1364.m3u8
+#EXTINF:-1 group-title="美國頻道",History Warfare Now
+http://192.168.50.176:8688/ch/2395.m3u8
+#EXTINF:-1 group-title="美國頻道",History 365
+http://192.168.50.176:8688/ch/2397.m3u8
+#EXTINF:-1 group-title="加拿大",The Weather Network
+http://192.168.50.176:8688/ch/1251.m3u8
+#EXTINF:-1 group-title="加拿大",CP 24 Canada
+http://192.168.50.176:8688/ch/1247.m3u8
+#EXTINF:-1 group-title="加拿大",CBC
+http://192.168.50.176:8688/ch/1252.m3u8
+#EXTINF:-1 group-title="加拿大",CTV
+http://192.168.50.176:8688/ch/1253.m3u8
+#EXTINF:-1 group-title="加拿大",CHCH
+http://192.168.50.176:8688/ch/1256.m3u8
+#EXTINF:-1 group-title="加拿大",CTV 2
+http://192.168.50.176:8688/ch/1257.m3u8
+#EXTINF:-1 group-title="加拿大",OMNI 1
+http://192.168.50.176:8688/ch/1258.m3u8
+#EXTINF:-1 group-title="加拿大",OMNI 西部
+http://192.168.50.176:8688/ch/1259.m3u8
+#EXTINF:-1 group-title="加拿大",TVO
+http://192.168.50.176:8688/ch/1260.m3u8
+#EXTINF:-1 group-title="加拿大",TLC Canada
+http://192.168.50.176:8688/ch/1262.m3u8
+#EXTINF:-1 group-title="加拿大",Love Nature
+http://192.168.50.176:8688/ch/1263.m3u8
+#EXTINF:-1 group-title="加拿大",Food Network Canada
+http://192.168.50.176:8688/ch/1265.m3u8
+#EXTINF:-1 group-title="加拿大",Cooking Channel Canada
+http://192.168.50.176:8688/ch/1266.m3u8
+#EXTINF:-1 group-title="加拿大",CTV Comedy
+http://192.168.50.176:8688/ch/1267.m3u8
+#EXTINF:-1 group-title="加拿大",Crave 1
+http://192.168.50.176:8688/ch/1269.m3u8
+#EXTINF:-1 group-title="加拿大",Crave 2
+http://192.168.50.176:8688/ch/1270.m3u8
+#EXTINF:-1 group-title="加拿大",Crave 3
+http://192.168.50.176:8688/ch/1271.m3u8
+#EXTINF:-1 group-title="加拿大",TSN 1
+http://192.168.50.176:8688/ch/1273.m3u8
+#EXTINF:-1 group-title="加拿大",TSN 2
+http://192.168.50.176:8688/ch/1274.m3u8
+#EXTINF:-1 group-title="加拿大",TSN 3
+http://192.168.50.176:8688/ch/1275.m3u8
+#EXTINF:-1 group-title="加拿大",TSN 4
+http://192.168.50.176:8688/ch/1276.m3u8
+#EXTINF:-1 group-title="加拿大",TSN 5
+http://192.168.50.176:8688/ch/1277.m3u8
+#EXTINF:-1 group-title="加拿大",SportNet ON
+http://192.168.50.176:8688/ch/1278.m3u8
+#EXTINF:-1 group-title="加拿大",SportNet One
+http://192.168.50.176:8688/ch/1279.m3u8
+#EXTINF:-1 group-title="加拿大",SportNet World
+http://192.168.50.176:8688/ch/1280.m3u8
+#EXTINF:-1 group-title="加拿大",SportNet 360
+http://192.168.50.176:8688/ch/1281.m3u8
+#EXTINF:-1 group-title="加拿大",NBA CA
+http://192.168.50.176:8688/ch/1282.m3u8
+#EXTINF:-1 group-title="加拿大",TreeHouse
+http://192.168.50.176:8688/ch/1283.m3u8
+#EXTINF:-1 group-title="加拿大",Sportsnet P
+http://192.168.50.176:8688/ch/3074.m3u8
+#EXTINF:-1 group-title="加拿大",Global
+http://192.168.50.176:8688/ch/1254.m3u8
+#EXTINF:-1 group-title="加拿大",City
+http://192.168.50.176:8688/ch/1255.m3u8
+#EXTINF:-1 group-title="加拿大",Business Network News
+http://192.168.50.176:8688/ch/1250.m3u8
+#EXTINF:-1 group-title="加拿大",CTV News
+http://192.168.50.176:8688/ch/1249.m3u8
+#EXTINF:-1 group-title="加拿大",CBC News
+http://192.168.50.176:8688/ch/1248.m3u8
+#EXTINF:-1 group-title="加拿大",Crave 4
+http://192.168.50.176:8688/ch/1272.m3u8
+#EXTINF:-1 group-title="加拿大",Cowboy Channel
+http://192.168.50.176:8688/ch/3183.m3u8
+#EXTINF:-1 group-title="加拿大",Canal Savoir
+http://192.168.50.176:8688/ch/3195.m3u8
+#EXTINF:-1 group-title="加拿大",Game+
+http://192.168.50.176:8688/ch/61.m3u8
+#EXTINF:-1 group-title="加拿大",Nature Time
+http://192.168.50.176:8688/ch/152.m3u8
+#EXTINF:-1 group-title="英國頻道",True entertainment
+http://192.168.50.176:8688/ch/1386.m3u8
+#EXTINF:-1 group-title="英國頻道",Discovery turbo
+http://192.168.50.176:8688/ch/1387.m3u8
+#EXTINF:-1 group-title="英國頻道",Alibi
+http://192.168.50.176:8688/ch/1398.m3u8
+#EXTINF:-1 group-title="英國頻道",5 star
+http://192.168.50.176:8688/ch/1400.m3u8
+#EXTINF:-1 group-title="英國頻道",Rte1
+http://192.168.50.176:8688/ch/1409.m3u8
+#EXTINF:-1 group-title="英國頻道",Rte2
+http://192.168.50.176:8688/ch/1410.m3u8
+#EXTINF:-1 group-title="英國頻道",Premiersp
+http://192.168.50.176:8688/ch/1411.m3u8
+#EXTINF:-1 group-title="英國頻道",History
+http://192.168.50.176:8688/ch/1413.m3u8
+#EXTINF:-1 group-title="英國頻道",CNBC
+http://192.168.50.176:8688/ch/1414.m3u8
+#EXTINF:-1 group-title="英國頻道",Tv3 virgin
+http://192.168.50.176:8688/ch/1416.m3u8
+#EXTINF:-1 group-title="英國頻道",Gold
+http://192.168.50.176:8688/ch/1422.m3u8
+#EXTINF:-1 group-title="英國頻道",Syfy
+http://192.168.50.176:8688/ch/1423.m3u8
+#EXTINF:-1 group-title="英國頻道",discovery science
+http://192.168.50.176:8688/ch/1424.m3u8
+#EXTINF:-1 group-title="英國頻道",Discovery investigation
+http://192.168.50.176:8688/ch/1426.m3u8
+#EXTINF:-1 group-title="英國頻道",Tg4
+http://192.168.50.176:8688/ch/1427.m3u8
+#EXTINF:-1 group-title="英國頻道",Cartoonito
+http://192.168.50.176:8688/ch/1429.m3u8
+#EXTINF:-1 group-title="英國頻道",Watch
+http://192.168.50.176:8688/ch/1430.m3u8
+#EXTINF:-1 group-title="英國頻道",Challenge
+http://192.168.50.176:8688/ch/1431.m3u8
+#EXTINF:-1 group-title="英國頻道",Pick
+http://192.168.50.176:8688/ch/1433.m3u8
+#EXTINF:-1 group-title="英國頻道",Nat Geo Wild
+http://192.168.50.176:8688/ch/1434.m3u8
+#EXTINF:-1 group-title="英國頻道",Nick jr
+http://192.168.50.176:8688/ch/1435.m3u8
+#EXTINF:-1 group-title="英國頻道",Quest
+http://192.168.50.176:8688/ch/1436.m3u8
+#EXTINF:-1 group-title="英國頻道",Sky News
+http://192.168.50.176:8688/ch/169.m3u8
+#EXTINF:-1 group-title="英國頻道",BT Sport 2
+http://192.168.50.176:8688/ch/166.m3u8
+#EXTINF:-1 group-title="英國頻道",BT Sport 3
+http://192.168.50.176:8688/ch/167.m3u8
+#EXTINF:-1 group-title="英國頻道",BT Sport 1
+http://192.168.50.176:8688/ch/165.m3u8
+#EXTINF:-1 group-title="英國頻道",Sky Sports 1
+http://192.168.50.176:8688/ch/172.m3u8
+#EXTINF:-1 group-title="英國頻道",Sky Sport 2
+http://192.168.50.176:8688/ch/171.m3u8
+#EXTINF:-1 group-title="英國頻道",Sky Sport 3
+http://192.168.50.176:8688/ch/183.m3u8
+#EXTINF:-1 group-title="英國頻道",Sky Sport 4
+http://192.168.50.176:8688/ch/417.m3u8
+#EXTINF:-1 group-title="英國頻道",Sky Sport 5
+http://192.168.50.176:8688/ch/418.m3u8
+#EXTINF:-1 group-title="英國頻道",sky news hd
+http://192.168.50.176:8688/ch/2779.m3u8
+#EXTINF:-1 group-title="英國頻道",sky sports mix
+http://192.168.50.176:8688/ch/2780.m3u8
+#EXTINF:-1 group-title="英國頻道",sky sports arena
+http://192.168.50.176:8688/ch/2781.m3u8
+#EXTINF:-1 group-title="英國頻道",sky sports football
+http://192.168.50.176:8688/ch/2782.m3u8
+#EXTINF:-1 group-title="英國頻道",sky sports premier league
+http://192.168.50.176:8688/ch/2783.m3u8
+#EXTINF:-1 group-title="英國頻道",Sky Sports F1
+http://192.168.50.176:8688/ch/182.m3u8
+#EXTINF:-1 group-title="英國頻道",cbs action
+http://192.168.50.176:8688/ch/3238.m3u8
+#EXTINF:-1 group-title="英國頻道",4seven hd
+http://192.168.50.176:8688/ch/3240.m3u8
+#EXTINF:-1 group-title="英國頻道",itvbe
+http://192.168.50.176:8688/ch/3279.m3u8
+#EXTINF:-1 group-title="英國頻道",5usa
+http://192.168.50.176:8688/ch/3280.m3u8
+#EXTINF:-1 group-title="英國頻道",e4p1
+http://192.168.50.176:8688/ch/3285.m3u8
+#EXTINF:-1 group-title="英國頻道",Wonder
+http://192.168.50.176:8688/ch/3286.m3u8
+#EXTINF:-1 group-title="英國頻道",World War
+http://192.168.50.176:8688/ch/2443.m3u8
+#EXTINF:-1 group-title="英國頻道",bt espn hd
+http://192.168.50.176:8688/ch/2790.m3u8
+#EXTINF:-1 group-title="法國頻道",FRANCE 24
+http://192.168.50.176:8688/ch/1042.m3u8
+#EXTINF:-1 group-title="法國頻道",Cine Permier
+http://192.168.50.176:8688/ch/2237.m3u8
+#EXTINF:-1 group-title="法國頻道",Paramount
+http://192.168.50.176:8688/ch/2233.m3u8
+#EXTINF:-1 group-title="法國頻道",Paris premiere
+http://192.168.50.176:8688/ch/2235.m3u8
+#EXTINF:-1 group-title="法國頻道",TF1 HD
+http://192.168.50.176:8688/ch/2236.m3u8
+#EXTINF:-1 group-title="法國頻道",Toute Lhistoire
+http://192.168.50.176:8688/ch/2238.m3u8
+#EXTINF:-1 group-title="德國頻道",Das Erste
+http://192.168.50.176:8688/ch/1523.m3u8
+#EXTINF:-1 group-title="德國頻道",BR Fernsehen
+http://192.168.50.176:8688/ch/3032.m3u8
+#EXTINF:-1 group-title="德國頻道",Tagesschau24
+http://192.168.50.176:8688/ch/1690.m3u8
+#EXTINF:-1 group-title="德國頻道",SR
+http://192.168.50.176:8688/ch/3220.m3u8
+#EXTINF:-1 group-title="德國頻道",Regio TV Bodensee
+http://192.168.50.176:8688/ch/457.m3u8
+#EXTINF:-1 group-title="德國頻道",Regio TV Stuttgart
+http://192.168.50.176:8688/ch/453.m3u8
+#EXTINF:-1 group-title="德國頻道",WDR
+http://192.168.50.176:8688/ch/409.m3u8
+#EXTINF:-1 group-title="德國頻道",DW德國之聲
+http://192.168.50.176:8688/ch/1059.m3u8
+#EXTINF:-1 group-title="意大利",Sky Calcio
+http://192.168.50.176:8688/ch/2737.m3u8
+#EXTINF:-1 group-title="意大利",SKY SPORT NBA
+http://192.168.50.176:8688/ch/2738.m3u8
+#EXTINF:-1 group-title="意大利",SKY F1
+http://192.168.50.176:8688/ch/2740.m3u8
+#EXTINF:-1 group-title="意大利",Sky sport uno
+http://192.168.50.176:8688/ch/1597.m3u8
+#EXTINF:-1 group-title="意大利",Deejay TV
+http://192.168.50.176:8688/ch/1601.m3u8
+#EXTINF:-1 group-title="意大利",Italia 1
+http://192.168.50.176:8688/ch/1616.m3u8
+#EXTINF:-1 group-title="新馬頻道",CNA
+http://192.168.50.176:8688/ch/2739.m3u8
+#EXTINF:-1 group-title="新馬頻道",Astro Aec
+http://192.168.50.176:8688/ch/433.m3u8
+#EXTINF:-1 group-title="新馬頻道",AEC
+http://192.168.50.176:8688/ch/2745.m3u8
+#EXTINF:-1 group-title="新馬頻道",CNA Originals
+http://192.168.50.176:8688/ch/3208.m3u8
+#EXTINF:-1 group-title="新馬頻道",Berita RTM
+http://192.168.50.176:8688/ch/361.m3u8
+#EXTINF:-1 group-title="新馬頻道",Channel8HD
+http://192.168.50.176:8688/ch/431.m3u8
+#EXTINF:-1 group-title="新馬頻道",TV2
+http://192.168.50.176:8688/ch/436.m3u8
+#EXTINF:-1 group-title="新馬頻道",Aniplus Asia
+http://192.168.50.176:8688/ch/3219.m3u8
+#EXTINF:-1 group-title="新馬頻道",TV3
+http://192.168.50.176:8688/ch/437.m3u8
+#EXTINF:-1 group-title="新馬頻道",TV8
+http://192.168.50.176:8688/ch/442.m3u8
+#EXTINF:-1 group-title="新馬頻道",Arena
+http://192.168.50.176:8688/ch/1172.m3u8
+#EXTINF:-1 group-title="新馬頻道",ChannelU
+http://192.168.50.176:8688/ch/443.m3u8
+#EXTINF:-1 group-title="新馬頻道",Channel5HD
+http://192.168.50.176:8688/ch/1930.m3u8
+#EXTINF:-1 group-title="新馬頻道",天映頻道
+http://192.168.50.176:8688/ch/441.m3u8
+#EXTINF:-1 group-title="新馬頻道",Astro歡喜
+http://192.168.50.176:8688/ch/432.m3u8
+#EXTINF:-1 group-title="新馬頻道",Astro Aod
+http://192.168.50.176:8688/ch/3499.m3u8
+#EXTINF:-1 group-title="新馬頻道",Astro華麗
+http://192.168.50.176:8688/ch/429.m3u8
+#EXTINF:-1 group-title="新馬頻道",Astro Awani
+http://192.168.50.176:8688/ch/440.m3u8
+#EXTINF:-1 group-title="新馬頻道",TV9
+http://192.168.50.176:8688/ch/438.m3u8
+#EXTINF:-1 group-title="新馬頻道",TV1
+http://192.168.50.176:8688/ch/435.m3u8
+#EXTINF:-1 group-title="新馬頻道",Astro Sp1
+http://192.168.50.176:8688/ch/444.m3u8
+#EXTINF:-1 group-title="新馬頻道",Astro Sp2
+http://192.168.50.176:8688/ch/445.m3u8
+#EXTINF:-1 group-title="新馬頻道",ASSP2_HD
+http://192.168.50.176:8688/ch/1071.m3u8
+#EXTINF:-1 group-title="新馬頻道",Astro Sp3
+http://192.168.50.176:8688/ch/446.m3u8
+#EXTINF:-1 group-title="新馬頻道",Astro Sp4
+http://192.168.50.176:8688/ch/3234.m3u8
+#EXTINF:-1 group-title="新馬頻道",Astro Sp4
+http://192.168.50.176:8688/ch/447.m3u8
+#EXTINF:-1 group-title="新馬頻道",CCM
+http://192.168.50.176:8688/ch/1438.m3u8
+#EXTINF:-1 group-title="新馬頻道",sony_one
+http://192.168.50.176:8688/ch/1451.m3u8
+#EXTINF:-1 group-title="新馬頻道",TV8
+http://192.168.50.176:8688/ch/1455.m3u8
+#EXTINF:-1 group-title="新馬頻道",Channel5
+http://192.168.50.176:8688/ch/141.m3u8
+#EXTINF:-1 group-title="新馬頻道",Channel U
+http://192.168.50.176:8688/ch/1077.m3u8
+#EXTINF:-1 group-title="新馬頻道",Vasantham
+http://192.168.50.176:8688/ch/1078.m3u8
+#EXTINF:-1 group-title="新馬頻道",Suria
+http://192.168.50.176:8688/ch/1076.m3u8
+#EXTINF:-1 group-title="新馬頻道",OKEY
+http://192.168.50.176:8688/ch/1075.m3u8
+#EXTINF:-1 group-title="新馬頻道",AXN
+http://192.168.50.176:8688/ch/1044.m3u8
+#EXTINF:-1 group-title="新馬頻道",BNC
+http://192.168.50.176:8688/ch/1045.m3u8
+#EXTINF:-1 group-title="菲律賓",Living Asia
+http://192.168.50.176:8688/ch/3498.m3u8
+#EXTINF:-1 group-title="菲律賓",Premier Sports
+http://192.168.50.176:8688/ch/1554.m3u8
+#EXTINF:-1 group-title="菲律賓",Abante TV
+http://192.168.50.176:8688/ch/1446.m3u8
+#EXTINF:-1 group-title="菲律賓",Mindanow Network
+http://192.168.50.176:8688/ch/1343.m3u8
+#EXTINF:-1 group-title="泰國頻道",Channel 5
+http://192.168.50.176:8688/ch/2316.m3u8
+#EXTINF:-1 group-title="泰國頻道",Channel 7
+http://192.168.50.176:8688/ch/2317.m3u8
+#EXTINF:-1 group-title="泰國頻道",Bus_Music
+http://192.168.50.176:8688/ch/2318.m3u8
+#EXTINF:-1 group-title="泰國頻道",Channel 8
+http://192.168.50.176:8688/ch/1140.m3u8
+#EXTINF:-1 group-title="泰國頻道",Gmm one
+http://192.168.50.176:8688/ch/2322.m3u8
+#EXTINF:-1 group-title="泰國頻道",Sweet_HD
+http://192.168.50.176:8688/ch/2323.m3u8
+#EXTINF:-1 group-title="泰國頻道",Thairath
+http://192.168.50.176:8688/ch/2324.m3u8
+#EXTINF:-1 group-title="泰國頻道",TPBS
+http://192.168.50.176:8688/ch/2325.m3u8
+#EXTINF:-1 group-title="泰國頻道",Workpoint
+http://192.168.50.176:8688/ch/2326.m3u8
+#EXTINF:-1 group-title="泰國頻道",PPTV_HD
+http://192.168.50.176:8688/ch/2331.m3u8
+#EXTINF:-1 group-title="泰國頻道",Amarin
+http://192.168.50.176:8688/ch/2320.m3u8
+#EXTINF:-1 group-title="泰國頻道",PPTV
+http://192.168.50.176:8688/ch/2319.m3u8
+#EXTINF:-1 group-title="泰國頻道",Police TV
+http://192.168.50.176:8688/ch/2242.m3u8
+#EXTINF:-1 group-title="泰國頻道",Esan TV
+http://192.168.50.176:8688/ch/2243.m3u8
+#EXTINF:-1 group-title="泰國頻道",Nation TV
+http://192.168.50.176:8688/ch/2245.m3u8
+#EXTINF:-1 group-title="泰國頻道",M Channel
+http://192.168.50.176:8688/ch/2246.m3u8
+#EXTINF:-1 group-title="泰國頻道",JKN
+http://192.168.50.176:8688/ch/2247.m3u8
+#EXTINF:-1 group-title="泰國頻道",Thai PBS
+http://192.168.50.176:8688/ch/1047.m3u8
+#EXTINF:-1 group-title="泰國頻道",NEWS1
+http://192.168.50.176:8688/ch/1608.m3u8
+#EXTINF:-1 group-title="泰國頻道",Channel 3
+http://192.168.50.176:8688/ch/2315.m3u8
+#EXTINF:-1 group-title="泰國頻道",Thailand ch3
+http://192.168.50.176:8688/ch/1839.m3u8
+#EXTINF:-1 group-title="印尼頻道",Kompass
+http://192.168.50.176:8688/ch/2577.m3u8
+#EXTINF:-1 group-title="印尼頻道",Rcti
+http://192.168.50.176:8688/ch/2734.m3u8
+#EXTINF:-1 group-title="印尼頻道",TVR
+http://192.168.50.176:8688/ch/3023.m3u8
+#EXTINF:-1 group-title="印尼頻道",Trans7_eko
+http://192.168.50.176:8688/ch/1485.m3u8
+#EXTINF:-1 group-title="印尼頻道",TVMU_eko
+http://192.168.50.176:8688/ch/1479.m3u8
+#EXTINF:-1 group-title="印尼頻道",NetTV
+http://192.168.50.176:8688/ch/1473.m3u8
+#EXTINF:-1 group-title="印尼頻道",Transtv
+http://192.168.50.176:8688/ch/1484.m3u8
+#EXTINF:-1 group-title="印尼頻道",MusicTV
+http://192.168.50.176:8688/ch/1145.m3u8
+#EXTINF:-1 group-title="印尼頻道",Tvone
+http://192.168.50.176:8688/ch/1482.m3u8
+#EXTINF:-1 group-title="印尼頻道",metrotv
+http://192.168.50.176:8688/ch/1481.m3u8
+#EXTINF:-1 group-title="印尼頻道",JTV_eko
+http://192.168.50.176:8688/ch/1483.m3u8
+#EXTINF:-1 group-title="印尼頻道",TV9
+http://192.168.50.176:8688/ch/1487.m3u8
+#EXTINF:-1 group-title="印尼頻道",Inewstv
+http://192.168.50.176:8688/ch/1474.m3u8
+#EXTINF:-1 group-title="印尼頻道",Gtv
+http://192.168.50.176:8688/ch/1475.m3u8
+#EXTINF:-1 group-title="印尼頻道",DaaiTV
+http://192.168.50.176:8688/ch/1478.m3u8
+#EXTINF:-1 group-title="印尼頻道",Mnctv
+http://192.168.50.176:8688/ch/1486.m3u8
+#EXTINF:-1 group-title="印尼頻道",Antv
+http://192.168.50.176:8688/ch/1488.m3u8
+#EXTINF:-1 group-title="印尼頻道",BeritaSatu
+http://192.168.50.176:8688/ch/2553.m3u8
+#EXTINF:-1 group-title="印尼頻道",CNA
+http://192.168.50.176:8688/ch/2739.m3u8
+#EXTINF:-1 group-title="越南頻道",HTV7 HD
+http://192.168.50.176:8688/ch/2251.m3u8
+#EXTINF:-1 group-title="越南頻道",HTV9 HD
+http://192.168.50.176:8688/ch/2253.m3u8
+#EXTINF:-1 group-title="越南頻道",HTV1
+http://192.168.50.176:8688/ch/2254.m3u8
+#EXTINF:-1 group-title="越南頻道",HTV2 HD
+http://192.168.50.176:8688/ch/2255.m3u8
+#EXTINF:-1 group-title="越南頻道",Max by HBO
+http://192.168.50.176:8688/ch/2261.m3u8
+#EXTINF:-1 group-title="越南頻道",Disney Chanel
+http://192.168.50.176:8688/ch/2262.m3u8
+#EXTINF:-1 group-title="越南頻道",Bóng Đá TV
+http://192.168.50.176:8688/ch/2263.m3u8
+#EXTINF:-1 group-title="澳洲",ABC News
+http://192.168.50.176:8688/ch/1508.m3u8
+#EXTINF:-1 group-title="澳洲",Breaking News
+http://192.168.50.176:8688/ch/1310.m3u8
+#EXTINF:-1 group-title="澳洲",C44 Adelaide
+http://192.168.50.176:8688/ch/31.m3u8
+#EXTINF:-1 group-title="澳洲",C31 Melbourne
+http://192.168.50.176:8688/ch/47.m3u8
+#EXTINF:-1 group-title="澳洲",Ticker News
+http://192.168.50.176:8688/ch/1399.m3u8
+#EXTINF:-1 group-title="澳洲",MTRSPT 1
+http://192.168.50.176:8688/ch/2406.m3u8
+#EXTINF:-1 group-title="澳洲",Sky Racing 2
+http://192.168.50.176:8688/ch/2413.m3u8
+#EXTINF:-1 group-title="澳洲",Sky racing 1
+http://192.168.50.176:8688/ch/2414.m3u8
+#EXTINF:-1 group-title="澳洲",The Wicked Tuna
+http://192.168.50.176:8688/ch/2411.m3u8
+#EXTINF:-1 group-title="澳洲",RCM
+http://192.168.50.176:8688/ch/2415.m3u8
+#EXTINF:-1 group-title="澳洲",Wild Stuff
+http://192.168.50.176:8688/ch/2769.m3u8
+#EXTINF:-1 group-title="澳洲",Project Runway
+http://192.168.50.176:8688/ch/2416.m3u8
+#EXTINF:-1 group-title="澳洲",Come Sine With Me
+http://192.168.50.176:8688/ch/497.m3u8
+#EXTINF:-1 group-title="澳洲",Action Hollywood Movies
+http://192.168.50.176:8688/ch/2417.m3u8
+#EXTINF:-1 group-title="澳洲",Firstlight
+http://192.168.50.176:8688/ch/2409.m3u8
+#EXTINF:-1 group-title="澳洲",Parliament TV
+http://192.168.50.176:8688/ch/2407.m3u8
+#EXTINF:-1 group-title="土耳其",TRT WORLD
+http://192.168.50.176:8688/ch/1022.m3u8
+#EXTINF:-1 group-title="土耳其",TR KANAL 7 HD
+http://192.168.50.176:8688/ch/2367.m3u8
+#EXTINF:-1 group-title="土耳其",TR TRT 1 HD
+http://192.168.50.176:8688/ch/3288.m3u8
+#EXTINF:-1 group-title="土耳其",TR BEYAZ TV HD
+http://192.168.50.176:8688/ch/2368.m3u8
+#EXTINF:-1 group-title="土耳其",TR A HABER HD
+http://192.168.50.176:8688/ch/2369.m3u8
+#EXTINF:-1 group-title="土耳其",TR HABER TURK HD
+http://192.168.50.176:8688/ch/2371.m3u8
+#EXTINF:-1 group-title="土耳其",TR CNN TURK HD
+http://192.168.50.176:8688/ch/2372.m3u8
+#EXTINF:-1 group-title="土耳其",TR 360 TV HD
+http://192.168.50.176:8688/ch/2373.m3u8
+#EXTINF:-1 group-title="土耳其",TR TRT COCUK HD
+http://192.168.50.176:8688/ch/2374.m3u8
+#EXTINF:-1 group-title="土耳其",TR TRT BELGESEL HD
+http://192.168.50.176:8688/ch/2375.m3u8
+#EXTINF:-1 group-title="土耳其",TR DMAX HD
+http://192.168.50.176:8688/ch/2376.m3u8
+#EXTINF:-1 group-title="土耳其",TR TRT SPOR HD
+http://192.168.50.176:8688/ch/2377.m3u8
+#EXTINF:-1 group-title="土耳其",TR ULUSAL TV
+http://192.168.50.176:8688/ch/2378.m3u8
+#EXTINF:-1 group-title="土耳其",TR BEIN SPORTS 4 HD
+http://192.168.50.176:8688/ch/2379.m3u8
+#EXTINF:-1 group-title="土耳其",TR BEIN SPORTS 2 HD
+http://192.168.50.176:8688/ch/2381.m3u8
+#EXTINF:-1 group-title="土耳其",TR BEIN SPORTS 1 HD
+http://192.168.50.176:8688/ch/2382.m3u8
+#EXTINF:-1 group-title="土耳其",TR KANAL D HD
+http://192.168.50.176:8688/ch/2384.m3u8
+#EXTINF:-1 group-title="土耳其",TR STAR TV HD
+http://192.168.50.176:8688/ch/2385.m3u8
+#EXTINF:-1 group-title="土耳其",TR SHOW TV HD
+http://192.168.50.176:8688/ch/2386.m3u8
+#EXTINF:-1 group-title="土耳其",TR KEMAL SUNAL TV HD
+http://192.168.50.176:8688/ch/2387.m3u8
+#EXTINF:-1 group-title="土耳其",TR A SPOR
+http://192.168.50.176:8688/ch/3289.m3u8
+#EXTINF:-1 group-title="土耳其",TR TV 8 HD
+http://192.168.50.176:8688/ch/2391.m3u8
+#EXTINF:-1 group-title="भारत",WION
+http://192.168.50.176:8688/ch/303.m3u8
+#EXTINF:-1 group-title="भारत",ZeeNews
+http://192.168.50.176:8688/ch/465.m3u8
+#EXTINF:-1 group-title="भारत",ABP Majha
+http://192.168.50.176:8688/ch/1782.m3u8
+#EXTINF:-1 group-title="भारत",ABP আনন্দ
+http://192.168.50.176:8688/ch/3096.m3u8
+#EXTINF:-1 group-title="भारत",ABP न्यूज़
+http://192.168.50.176:8688/ch/2457.m3u8
+#EXTINF:-1 group-title="भारत",IndiaTV
+http://192.168.50.176:8688/ch/1607.m3u8
+#EXTINF:-1 group-title="भारत",TV9 Marathi
+http://192.168.50.176:8688/ch/2281.m3u8
+#EXTINF:-1 group-title="भारत",Sun TV
+http://192.168.50.176:8688/ch/1458.m3u8
+#EXTINF:-1 group-title="भारत",Star Vijay
+http://192.168.50.176:8688/ch/1459.m3u8
+#EXTINF:-1 group-title="भारत",Thanthi TV
+http://192.168.50.176:8688/ch/1462.m3u8
+#EXTINF:-1 group-title="भारत",Raj Musix
+http://192.168.50.176:8688/ch/1463.m3u8
+#EXTINF:-1 group-title="俄羅斯",RT News
+http://192.168.50.176:8688/ch/2564.m3u8
+#EXTINF:-1 group-title="俄羅斯",RT Documentary
+http://192.168.50.176:8688/ch/2611.m3u8
+#EXTINF:-1 group-title="俄羅斯",TV CENTR
+http://192.168.50.176:8688/ch/2451.m3u8
+#EXTINF:-1 group-title="私密頻道",松視3
+http://192.168.50.176:8688/ch/404.m3u8
+#EXTINF:-1 group-title="私密頻道",潘朵拉完美
+http://192.168.50.176:8688/ch/410.m3u8
+#EXTINF:-1 group-title="私密頻道",HAPPY
+http://192.168.50.176:8688/ch/2908.m3u8
+#EXTINF:-1 group-title="私密頻道",JStar
+http://192.168.50.176:8688/ch/2909.m3u8
+#EXTINF:-1 group-title="私密頻道",彩虹E
+http://192.168.50.176:8688/ch/406.m3u8
+#EXTINF:-1 group-title="私密頻道",彩虹E
+http://192.168.50.176:8688/ch/2935.m3u8
+#EXTINF:-1 group-title="私密頻道",彩虹K
+http://192.168.50.176:8688/ch/415.m3u8
+#EXTINF:-1 group-title="私密頻道",Brazzers TV
+http://192.168.50.176:8688/ch/3076.m3u8
+#EXTINF:-1 group-title="私密頻道",Babes XXX
+http://192.168.50.176:8688/ch/3085.m3u8
+#EXTINF:-1 group-title="私密頻道",BABES
+http://192.168.50.176:8688/ch/3088.m3u8
+#EXTINF:-1 group-title="私密頻道",BABES UNLEASHED
+http://192.168.50.176:8688/ch/3089.m3u8
+#EXTINF:-1 group-title="私密頻道",BAEB Perv City
+http://192.168.50.176:8688/ch/3090.m3u8
+#EXTINF:-1 group-title="私密頻道",BRAZZERS EN ESPANOL
+http://192.168.50.176:8688/ch/3092.m3u8
+#EXTINF:-1 group-title="私密頻道",BUSTY LOVER
+http://192.168.50.176:8688/ch/3093.m3u8
+#EXTINF:-1 group-title="私密頻道",Blue Hustler
+http://192.168.50.176:8688/ch/3077.m3u8
+#EXTINF:-1 group-title="私密頻道",潘朵拉完美
+http://192.168.50.176:8688/ch/2932.m3u8
+#EXTINF:-1 group-title="私密頻道",Banana香蕉
+http://192.168.50.176:8688/ch/2930.m3u8
+#EXTINF:-1 group-title="私密頻道",LOOK
+http://192.168.50.176:8688/ch/2933.m3u8
+#EXTINF:-1 group-title="私密頻道",極限電影
+http://192.168.50.176:8688/ch/405.m3u8
+#EXTINF:-1 group-title="私密頻道",彩虹频道
+http://192.168.50.176:8688/ch/2914.m3u8
+#EXTINF:-1 group-title="私密頻道",奥视频道
+http://192.168.50.176:8688/ch/2915.m3u8
+#EXTINF:-1 group-title="私密頻道",EXXXTRA SMALL
+http://192.168.50.176:8688/ch/3099.m3u8
+#EXTINF:-1 group-title="私密頻道",DAUGHTER SWAP
+http://192.168.50.176:8688/ch/3095.m3u8
+#EXTINF:-1 group-title="私密頻道",EROTIC SPICE
+http://192.168.50.176:8688/ch/3098.m3u8
+#EXTINF:-1 group-title="私密頻道",FAKE AGENT
+http://192.168.50.176:8688/ch/3100.m3u8
+#EXTINF:-1 group-title="私密頻道",FAKE COP
+http://192.168.50.176:8688/ch/3102.m3u8
+#EXTINF:-1 group-title="私密頻道",SEX WORKING
+http://192.168.50.176:8688/ch/3130.m3u8
+#EXTINF:-1 group-title="私密頻道",苍井空
+http://192.168.50.176:8688/ch/3154.m3u8
+#EXTINF:-1 group-title="私密頻道",金丝雀
+http://192.168.50.176:8688/ch/3155.m3u8
+#EXTINF:-1 group-title="私密頻道",中字有码
+http://192.168.50.176:8688/ch/3157.m3u8
+#EXTINF:-1 group-title="私密頻道",波多野结衣
+http://192.168.50.176:8688/ch/3158.m3u8
+#EXTINF:-1 group-title="私密頻道",猫先生
+http://192.168.50.176:8688/ch/3161.m3u8
+#EXTINF:-1 group-title="私密頻道",上原亜衣
+http://192.168.50.176:8688/ch/3162.m3u8
+#EXTINF:-1 group-title="私密頻道",天堂素人約啪
+http://192.168.50.176:8688/ch/3164.m3u8
+#EXTINF:-1 group-title="私密頻道",天美
+http://192.168.50.176:8688/ch/3171.m3u8
+#EXTINF:-1 group-title="私密頻道",91短视频
+http://192.168.50.176:8688/ch/3172.m3u8
+#EXTINF:-1 group-title="私密頻道",午夜寻花
+http://192.168.50.176:8688/ch/3180.m3u8
+#EXTINF:-1 group-title="私密頻道",麻豆大番
+http://192.168.50.176:8688/ch/3184.m3u8
+#EXTINF:-1 group-title="私密頻道",鸭总侦探
+http://192.168.50.176:8688/ch/3186.m3u8
+#EXTINF:-1 group-title="私密頻道",中字有码3
+http://192.168.50.176:8688/ch/3187.m3u8
+#EXTINF:-1 group-title="私密頻道",麻豆
+http://192.168.50.176:8688/ch/3188.m3u8
+#EXTINF:-1 group-title="私密頻道",麻豆外番
+http://192.168.50.176:8688/ch/3189.m3u8
+#EXTINF:-1 group-title="私密頻道",无码破解
+http://192.168.50.176:8688/ch/3190.m3u8
+#EXTINF:-1 group-title="私密頻道",韩国三级 1
+http://192.168.50.176:8688/ch/3193.m3u8
+#EXTINF:-1 group-title="私密頻道",韩国三级 2
+http://192.168.50.176:8688/ch/3194.m3u8
